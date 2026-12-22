@@ -1,0 +1,49 @@
+# Oxford website — agent notes
+
+## Project
+
+This is a GitHub Pages-compatible Jekyll site for Aleksandr, using Bootstrap 5.3, Sass, and the Oxford Blue editorial visual system.
+
+## Code quality
+
+- All generated or edited code must be human-readable, consistently formatted, and suitable for long-term maintenance.
+- Prefer clear multi-line HTML, Liquid, CSS, JavaScript, and YAML over compressed one-line markup or minified source.
+- Use descriptive names, small focused sections, and comments only where they clarify non-obvious decisions.
+- Avoid clever shortcuts and unnecessary abstractions; future contributors should be able to understand and safely edit the code without additional context.
+
+## Structure
+
+- `_layouts/default.html` contains the shared document shell, navigation, theme switcher, and footer.
+- `assets/css/style.scss` contains the custom design system and responsive styles.
+- `assets/js/theme.js` handles the Light/Dark/System theme preference.
+- jQuery 3.7.1 is loaded before `assets/js/theme.js`; use it for site interactions.
+- `_data/cv.yml` is the single source of truth for the English CV.
+- `_data/i18n.yml` contains shared English/Russian interface labels.
+- `index.markdown`, `cv.md`, and `speaking.md` are the English pages.
+- `ru/` contains the Russian equivalents at `/ru/`, `/ru/cv/`, and `/ru/speaking/`.
+
+## Content and language conventions
+
+- Keep English at the existing root URLs and Russian under `/ru/`.
+- Add `lang` and `translation_url` front matter to translated pages so the language switcher stays correct.
+- Keep the language control labelled `RU | EN`.
+- Use placeholders when personal details are not yet supplied; do not invent biographical facts.
+- Keep CV data in YAML rather than duplicating it in layouts where practical.
+
+## Design conventions
+
+- Use Ubuntu as the only typeface and the CSS custom properties defined in `style.scss` for colours.
+- Preserve the restrained editorial style: generous whitespace, subtle borders, minimal shadows, and muted brass accents.
+- Keep the SVG creature lightweight and respect `prefers-reduced-motion`.
+- Ensure new components work in both `[data-bs-theme="light"]` and `[data-bs-theme="dark"]`.
+- Prefer Bootstrap utilities and existing styles over adding dependencies or a new framework.
+
+## Verification
+
+Run this before handing off changes:
+
+```sh
+bundle exec jekyll build
+```
+
+Also check `git diff --check` and verify both English and Russian routes in `_site/` when changing templates or content.

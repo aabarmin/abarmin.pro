@@ -1,0 +1,16 @@
+en:
+  language_name: English
+  switch_label: RU | EN
+  nav_home: Home
+  nav_cv: CV
+  nav_speaking: Speaking
+  theme_label: Toggle dark mode
+  footer: Built with care in Oxford blue.
+ru:
+  language_name: Русский
+  switch_label: RU | EN
+  nav_home: Главная
+  nav_cv: Резюме
+  nav_speaking: Выступления
+  theme_label: Переключить тёмную тему
+  footer: Сделано с вниманием к деталям в оксфордском синем.
