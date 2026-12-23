@@ -1,0 +1,22 @@
+en:
+  site_title: Aleksandr Barmin
+  site_subtitle: Building better worlds with better software
+  language_name: English
+  switch_label: RU | EN
+  nav_home: Home
+  nav_cv: CV
+  nav_talks: Talks
+  nav_articles: Articles
+  theme_label: Toggle dark mode
+  footer_engine: Powered by Jekyll
+ru:
+  site_title: Александр Бармин
+  site_subtitle: Building better worlds with better software
+  language_name: Русский
+  switch_label: RU | EN
+  nav_home: Главная
+  nav_cv: Резюме
+  nav_talks: Выступления
+  nav_articles: Статьи
+  theme_label: Переключить тёмную тему
+  footer_engine: Работает на Jekyll

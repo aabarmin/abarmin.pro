@@ -1,0 +1,36 @@
+profile:
+  name: Aleksandr
+  headline: Software engineer, community builder and lifelong learner.
+  summary: A thoughtful engineer interested in dependable software, learning cultures and communities that help people thrive.
+  location: Oxford, United Kingdom
+experience:
+  - company: Your organisation
+    location: Oxford, UK
+    positions:
+      - title: Senior Software Engineer
+        period: 2023 — Present
+        highlights:
+          - "Lead the design and delivery of software that solves meaningful, everyday problems."
+          - "Collaborate across disciplines to turn uncertain ideas into clear, maintainable systems."
+      - title: Software Engineer
+        period: 2020 — 2023
+        highlights:
+          - "Built product capabilities with a focus on quality, accessibility and long-term ownership."
+skills:
+  - Software design & architecture
+  - Web application development
+  - Technical leadership
+  - Developer experience
+  - Community building
+  - Public speaking
+education:
+  - institution: Add education details
+    qualification: Degree / qualification
+    period: Year — Year
+certifications:
+  - name: Add relevant certification
+    issuer: Issuing organisation
+    year: Year
+community:
+  - title: Community organiser and mentor
+    description: "Creating opportunities for engineers to meet, learn and share their experience."
