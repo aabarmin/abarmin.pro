@@ -64,13 +64,20 @@
     <main>{{ content }}</main>
 
     <footer class="site-footer">
-      <div class="container shell d-md-flex justify-content-between">
-        <p>© {{ 'now' | date: '%Y' }} {{ words.site_title }}. {{ words.footer }}</p>
-        <p>
-          <a href="https://github.com/abarmin">GitHub</a> ·
-          <a href="#">LinkedIn</a> ·
-          <a href="mailto:hello@abarmin.pro">Email</a>
-        </p>
+      <div class="container shell">
+        <div class="row">
+          <div class="col-md-6">
+            <p>© {{ 'now' | date: '%Y' }} {{ words.site_title }}.</p>
+            <p>{{ words.site_subtitle }}</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <p>
+              <a href="https://github.com/abarmin">GitHub</a> ·
+              <a href="#">LinkedIn</a> ·
+              <a href="mailto:hello@abarmin.pro">Email</a>
+            </p>
+          </div>
+        </div>
       </div>
     </footer>
 

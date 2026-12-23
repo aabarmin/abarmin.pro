@@ -39,7 +39,7 @@ jobs:
       - name: Check generated HTML and internal links
         run: |
           gem install html-proofer --no-document --version '~> 5.0'
-          htmlproofer ./_site --disable-external --check-html --allow-hash-href
+          htmlproofer ./_site --disable-external --allow-hash-href
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

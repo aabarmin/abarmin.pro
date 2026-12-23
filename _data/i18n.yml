@@ -1,5 +1,6 @@
 en:
   site_title: Aleksandr Barmin
+  site_subtitle: Building better worlds with better software
   language_name: English
   switch_label: RU | EN
   nav_home: Home
@@ -7,9 +8,10 @@ en:
   nav_talks: Talks
   nav_articles: Articles
   theme_label: Toggle dark mode
-  footer: Built with care in Oxford blue.
+  footer: Building better worlds with better software.
 ru:
   site_title: Александр Бармин
+  site_subtitle: Building better worlds with better software
   language_name: Русский
   switch_label: RU | EN
   nav_home: Главная
@@ -17,4 +19,3 @@ ru:
   nav_talks: Выступления
   nav_articles: Статьи
   theme_label: Переключить тёмную тему
-  footer: Сделано с вниманием к деталям в оксфордском синем.
