@@ -8,6 +8,7 @@ This is a GitHub Pages-compatible Jekyll site for Aleksandr, using Bootstrap 5.3
 
 - All generated or edited code must be human-readable, consistently formatted, and suitable for long-term maintenance.
 - Prefer clear multi-line HTML, Liquid, CSS, JavaScript, and YAML over compressed one-line markup or minified source.
+- Never commit minified or compressed source files; generated production bundles belong in build output, not in the editable source tree.
 - Use descriptive names, small focused sections, and comments only where they clarify non-obvious decisions.
 - Avoid clever shortcuts and unnecessary abstractions; future contributors should be able to understand and safely edit the code without additional context.
 
