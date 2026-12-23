@@ -50,3 +50,5 @@ bundle exec jekyll build
 ```
 
 Also check `git diff --check` and verify both English and Russian routes in `_site/` when changing templates or content.
+
+GitHub Actions runs the same Jekyll build and uses HTML Proofer to check generated internal links. Pull requests run the checks without deploying; pushes to `main` deploy through the GitHub Pages environment.
