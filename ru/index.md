@@ -5,7 +5,93 @@ permalink: /ru/
 lang: ru
 translation_url: /
 ---
-<section class="hero"><div class="container shell"><div class="row align-items-center g-5"><div class="col-lg-7"><p class="eyebrow">Личные заметки инженера</p><h1 class="display-title">Александр.</h1><p class="hero-lead">Инженер-программист, создатель сообществ и вечный ученик. Я создаю полезные системы, делюсь опытом и помогаю людям находить свой путь в технологиях.</p><div class="d-flex gap-4 flex-wrap mt-4"><a class="btn button-oxford" href="{{ '/ru/cv/' | relative_url }}">Моё резюме</a><a class="button-quiet" href="{{ '/ru/speaking/' | relative_url }}">Выступления и сообщество</a></div></div><div class="col-lg-5"><svg class="creature" viewBox="0 0 460 300" role="img" aria-label="Абстрактный пиксельный скат" xmlns="http://www.w3.org/2000/svg"><g fill="var(--brass)"><rect x="79" y="65" width="5" height="5"/><rect x="365" y="72" width="4" height="4"/><rect x="326" y="219" width="5" height="5"/></g><g class="ray" fill="none" stroke="var(--primary)" stroke-linejoin="miter"><path class="wing" d="M227 146 92 96l57 103 77-31 77 31 57-103z" fill="var(--soft)" stroke-width="2"/><path d="m92 96 134 50 134-50-57 103-77-31-77 31z" stroke-width="2"/><path d="m136 113 90 33 90-33M149 199l77-31 77 31M226 146v22" stroke="var(--brass)" stroke-width="2"/><path class="tail" d="M303 155c44 10 53 41 74 31 11-5 4-17 20-26" stroke-width="3"/><rect x="215" y="137" width="7" height="7" fill="var(--brass)" stroke="none"/><rect x="230" y="137" width="7" height="7" fill="var(--brass)" stroke="none"/></g></svg></div></div></div></section>
-<section class="editorial-section"><div class="container shell"><div class="row g-5"><div class="col-lg-4"><p class="section-label">01 / Обо мне</p><h2 class="section-title">Делаю хорошую работу открыто и внимательно.</h2></div><div class="col-lg-7"><p class="section-copy">Меня интересует спокойная работа, которая стоит за хорошим программным обеспечением: взвешенные решения, дружелюбные сообщества и продукты, заслуживающие доверия.</p><p class="note mt-4">Сейчас создаю программное обеспечение, постоянно учусь и помогаю другим работать лучше.</p></div></div></div></section>
-<section class="editorial-section"><div class="container shell"><div class="row g-5"><div class="col-lg-4"><p class="section-label">02 / Опыт</p><h2 class="section-title">Практика, которая развивается со временем.</h2><a class="button-quiet" href="{{ '/ru/cv/' | relative_url }}">Полное резюме</a></div><div class="col-lg-7"><article class="feature"><p class="meta">РАЗРАБОТКА</p><h3>Надёжные продукты и платформы</h3><p class="mb-0 text-body-secondary">Продуманная техническая работа — от первых идей до систем, которые служат долго.</p></article><article class="feature"><p class="meta">СООБЩЕСТВО</p><h3>Люди, объединённые общим ремеслом</h3><p class="mb-0 text-body-secondary">Создаю открытые пространства для обмена идеями и совместного обучения.</p></article></div></div></div></section>
-<section class="editorial-section"><div class="container shell"><div class="row g-5"><div class="col-lg-4"><p class="section-label">03 / Выступления</p><h2 class="section-title">Разговоры, которые имеют значение.</h2></div><div class="col-lg-7"><p class="section-copy">Говорю о разработке, сообществах и привычках, которые помогают строить устойчивую карьеру в технологиях.</p><a class="button-quiet" href="{{ '/ru/speaking/' | relative_url }}">Мои выступления</a></div></div></div></section>
+
+<section class="hero">
+  <div class="container shell">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-8">
+        <p class="eyebrow">Building better worlds with better software</p>
+        <h1 class="display-title">Александр Бармин</h1>
+        <p class="hero-lead">
+          Инженер-программист, создатель сообществ и любопытный искатель - строю системы,
+          которые делают жизнь людей лучше.
+        </p>
+        <div class="d-flex gap-4 flex-wrap mt-4">
+          <a class="btn button-oxford" href="{{ '/ru/speaking/' | relative_url }}">Мои выступления</a>
+          <a class="button-quiet" href="{{ '/ru/articles/' | relative_url }}">Статьи</a>
+          <a class="button-quiet" href="{{ '/ru/cv/' | relative_url }}">Опыт</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="editorial-section">
+  <div class="container shell">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <p class="section-label">01 / Обо мне</p>
+        <h2 class="section-title">С упором на результат.</h2>
+      </div>
+      <div class="col-lg-7">
+        <p class="section-copy">
+          Больше всего в работе я ценю спокойствие и надежность: взвешенные решения, слаженные
+          команды и продукты, заслуживающие доверия.
+        </p>
+        <p class="note mt-4">
+          Сейчас я руковожу командой обработки транзакций в Wise
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="editorial-section">
+  <div class="container shell">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <p class="section-label">02 / Опыт</p>
+        <h2 class="section-title">Опыт, накопленный с годами.</h2>
+        <a class="button-quiet" href="{{ '/ru/cv/' | relative_url }}">Полное резюме</a>
+      </div>
+      <div class="col-lg-7">
+        <article class="feature">
+          <p class="meta">РАЗРАБОТКА</p>
+          <h3>Решения и продукты</h3>
+          <p class="mb-0 text-body-secondary">
+            У меня есть опыт создания программного обеспечения в различных областях:
+            организационно-распорядительный документооборот, образование,
+            решения для юристов и адвокатов, финтех.
+          </p>
+        </article>
+        <article class="feature">
+          <p class="meta">СООБЩЕСТВО</p>
+          <h3>Инженеры, объединенные общей целью</h3>
+          <p class="mb-0 text-body-secondary">
+            Я создал инженерное сообщество в EPAM Systems UK, развиваю собственный YouTube канал
+            и сообщество в Telegram. 
+          </p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="editorial-section">
+  <div class="container shell">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <p class="section-label">03 / Выступления</p>
+        <h2 class="section-title">Доклады на основе опыта.</h2>
+      </div>
+      <div class="col-lg-7">
+        <p class="section-copy">
+          Чем больше вариантов решения задач мы знаем, тем более взвешенные решения мы можем
+          принимать. В своих выступлениях я рассказываю о проблемах и опыте, который я приобрел
+          решая эти проблемы. 
+        </p>
+        <a class="button-quiet" href="{{ '/ru/speaking/' | relative_url }}">Мои выступления</a>
+      </div>
+    </div>
+  </div>
+</section>

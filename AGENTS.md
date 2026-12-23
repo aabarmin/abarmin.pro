@@ -19,12 +19,15 @@ This is a GitHub Pages-compatible Jekyll site for Aleksandr, using Bootstrap 5.3
 - jQuery 3.7.1 is loaded before `assets/js/theme.js`; use it for site interactions.
 - `_data/cv.yml` is the single source of truth for the English CV.
 - `_data/i18n.yml` contains shared English/Russian interface labels.
+- `_data/navigation.yml` contains the top-level navigation item keys and localized URLs; labels come from `_data/i18n.yml`.
 - `index.markdown`, `cv.md`, and `speaking.md` are the English pages.
 - `ru/` contains the Russian equivalents at `/ru/`, `/ru/cv/`, and `/ru/speaking/`.
+- The English talks page is published at `/talks/` (its source file remains `speaking.md` until the content migration is complete).
 
 ## Content and language conventions
 
 - Keep English at the existing root URLs and Russian under `/ru/`.
+- Add or reorder top-level navigation items in `_data/navigation.yml`, not directly in the layout.
 - Add `lang` and `translation_url` front matter to translated pages so the language switcher stays correct.
 - Keep the language control labelled `RU | EN`.
 - Use placeholders when personal details are not yet supplied; do not invent biographical facts.

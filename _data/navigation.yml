@@ -1,0 +1,18 @@
+en:
+  - key: nav_home
+    url: /
+  - key: nav_cv
+    url: /cv/
+  - key: nav_talks
+    url: /talks/
+  - key: nav_articles
+    url: /articles/
+ru:
+  - key: nav_home
+    url: /ru/
+  - key: nav_cv
+    url: /ru/cv/
+  - key: nav_talks
+    url: /ru/speaking/
+  - key: nav_articles
+    url: /ru/articles/

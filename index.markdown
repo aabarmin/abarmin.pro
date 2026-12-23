@@ -4,7 +4,91 @@ title: Home
 lang: en
 translation_url: /ru/
 ---
-<section class="hero"><div class="container shell"><div class="row align-items-center g-5"><div class="col-lg-7"><p class="eyebrow">Independent notes from an engineer</p><h1 class="display-title">Aleksandr.</h1><p class="hero-lead">Software engineer, community builder and lifelong learner. I make useful systems, share what I learn, and enjoy helping people find their way through technology.</p><div class="d-flex gap-4 flex-wrap mt-4"><a class="btn button-oxford" href="{{ '/cv/' | relative_url }}">Read my CV</a><a class="button-quiet" href="{{ '/speaking/' | relative_url }}">Speaking &amp; community</a></div></div><div class="col-lg-5"><svg class="creature" viewBox="0 0 460 300" role="img" aria-label="An abstract pixel manta ray, gently swimming" xmlns="http://www.w3.org/2000/svg"><g fill="var(--brass)"><rect x="79" y="65" width="5" height="5"/><rect x="365" y="72" width="4" height="4"/><rect x="326" y="219" width="5" height="5"/></g><g class="ray" fill="none" stroke="var(--primary)" stroke-linejoin="miter"><path class="wing" d="M227 146 92 96l57 103 77-31 77 31 57-103z" fill="var(--soft)" stroke-width="2"/><path d="m92 96 134 50 134-50-57 103-77-31-77 31z" stroke-width="2"/><path d="m136 113 90 33 90-33M149 199l77-31 77 31M226 146v22" stroke="var(--brass)" stroke-width="2"/><path class="tail" d="M303 155c44 10 53 41 74 31 11-5 4-17 20-26" stroke-width="3"/><rect x="215" y="137" width="7" height="7" fill="var(--brass)" stroke="none"/><rect x="230" y="137" width="7" height="7" fill="var(--brass)" stroke="none"/></g></svg></div></div></div></section>
-<section class="editorial-section"><div class="container shell"><div class="row g-5"><div class="col-lg-4"><p class="section-label">01 / About</p><h2 class="section-title">Working in public, with care.</h2></div><div class="col-lg-7"><p class="section-copy">I’m interested in the quiet work behind good software: sound decisions, generous communities, and products that earn people’s trust. This is a small, evolving record of the work and conversations that matter to me.</p><p class="note mt-4">Currently shaping software, learning continuously, and making room for others to do their best work.</p></div></div></div></section>
-<section class="editorial-section"><div class="container shell"><div class="row g-5"><div class="col-lg-4"><p class="section-label">02 / Experience</p><h2 class="section-title">A practice built over time.</h2><a class="button-quiet" href="{{ '/cv/' | relative_url }}">Full CV</a></div><div class="col-lg-7"><article class="feature"><p class="meta">ENGINEERING</p><h3>Building dependable products and platforms</h3><p class="mb-0 text-body-secondary">Thoughtful technical delivery, from early discovery to systems that keep working long after launch.</p></article><article class="feature"><p class="meta">COMMUNITY</p><h3>Connecting people around shared craft</h3><p class="mb-0 text-body-secondary">Creating welcoming spaces to exchange ideas, learn together, and make the local technology scene stronger.</p></article></div></div></div></section>
-<section class="editorial-section"><div class="container shell"><div class="row g-5"><div class="col-lg-4"><p class="section-label">03 / Speaking</p><h2 class="section-title">Conversations worth having.</h2></div><div class="col-lg-7"><p class="section-copy">I enjoy practical talks and honest conversations about software engineering, community, and the habits that support a sustainable career.</p><a class="button-quiet" href="{{ '/speaking/' | relative_url }}">Explore speaking</a></div></div></div></section>
+<section class="hero">
+  <div class="container shell">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-8">
+        <p class="eyebrow">Building better worlds with better software</p>
+        <h1 class="display-title">Aleksandr Barmin</h1>
+        <p class="hero-lead">
+          Software engineer, community builder and lifelong learner. I make useful systems,
+          share what I learn, and enjoy helping people find their way through technology.
+        </p>
+        <div class="d-flex gap-4 flex-wrap mt-4">
+          <a class="btn button-oxford" href="{{ '/talks/' | relative_url }}">My talks</a>
+          <a class="button-quiet" href="{{ '/articles/' | relative_url }}">Articles</a>
+          <a class="button-quiet" href="{{ '/cv/' | relative_url }}">Experience</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="editorial-section">
+  <div class="container shell">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <p class="section-label">01 / About</p>
+        <h2 class="section-title">Working in public, with care.</h2>
+      </div>
+      <div class="col-lg-7">
+        <p class="section-copy">
+          I’m interested in the quiet work behind good software: sound decisions, generous
+          communities, and products that make the world better.
+        </p>
+        <p class="note mt-4">
+          Currently, I’m an Engineering Lead at Wise, building reliable systems for transaction processing.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="editorial-section">
+  <div class="container shell">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <p class="section-label">02 / Experience</p>
+        <h2 class="section-title">A practice built over time.</h2>
+        <a class="button-quiet" href="{{ '/cv/' | relative_url }}">Full CV</a>
+      </div>
+      <div class="col-lg-7">
+        <article class="feature">
+          <p class="meta">ENGINEERING</p>
+          <h3>Building products and platforms</h3>
+          <p class="mb-0 text-body-secondary">
+            Experience building software systems across enterprise content management, EdTech,
+            LegalTech, and fintech.
+          </p>
+        </article>
+        <article class="feature">
+          <p class="meta">COMMUNITY</p>
+          <h3>Connecting people around shared craft</h3>
+          <p class="mb-0 text-body-secondary">
+            Built my own YouTube channel from the ground up and established an engineering
+            community at EPAM Systems.
+          </p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="editorial-section">
+  <div class="container shell">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <p class="section-label">03 / Talks</p>
+        <h2 class="section-title">Conversations worth having.</h2>
+      </div>
+      <div class="col-lg-7">
+        <p class="section-copy">
+          The more we understand, the better decisions we can make. I’ve been sharing my
+          perspective online and in person, and I’m always open to a new conversation.
+        </p>
+        <a class="button-quiet" href="{{ '/talks/' | relative_url }}">Explore talks</a>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>Александр Бармин</title>
+  <rect width="64" height="64" rx="12" fill="#1B365D" />
+  <path d="M16 48 32 14l16 34h-8l-8-18-8 18z" fill="#C49A6C" />
+  <path d="M25 39h14" stroke="#F6F8FB" stroke-width="4" stroke-linecap="square" />
+</svg>
