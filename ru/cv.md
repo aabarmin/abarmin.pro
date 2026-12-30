@@ -4,84 +4,117 @@ title: Резюме
 permalink: /ru/cv/
 lang: ru
 translation_url: /cv/
+scrollspy: true
 ---
 
 <div class="container shell cv">
   <header class="page-hero">
     <p class="eyebrow">Резюме</p>
-    <h1>Александр Бармин</h1>
-    <p>Инженер-программист, создатель сообществ и вечный ученик.</p>
-    <p class="meta">Оксфорд, Великобритания</p>
+    <h1>{{ site.data.cv_ru.profile.name }}</h1>
+    <p>{{ site.data.cv_ru.profile.headline }}</p>
+    <p class="meta">{{ site.data.cv_ru.profile.location }}</p>
   </header>
 
-  <article>
-    <section class="cv-section">
-      <h2>Профиль</h2>
-      <p class="section-copy mb-0">
-        Инженер, которому важны надёжное программное обеспечение, культура обучения и сообщества,
-        помогающие людям развиваться.
-      </p>
-    </section>
+  <div class="cv-layout">
+    <aside class="cv-timeline" aria-label="Хронология резюме">
+      <nav id="cv-timeline">
+        <p class="section-label">Хронология</p>
+        <ol>
+          {% for employer in site.data.cv_ru.experience %}
+            {% for position in employer.positions %}
+              <li><a href="#{{ position.anchor }}">{{ position.year }}</a></li>
+            {% endfor %}
+          {% endfor %}
+        </ol>
+      </nav>
+    </aside>
 
-    <section class="cv-section">
-      <h2>Профессиональный опыт</h2>
-      <div class="cv-entry">
-        <div class="d-flex justify-content-between flex-wrap">
-          <h3>Ваша организация</h3>
-          <span class="meta">Оксфорд, Великобритания</span>
+    <article class="cv-content">
+      <section class="cv-section">
+        <h2>Кратко</h2>
+        <p class="section-copy mb-0">
+          {{ site.data.cv_ru.profile.summary }}
+        </p>
+      </section>
+
+      <section class="cv-section">
+        <h2>Контакты</h2>
+        <ul class="cv-contact-list">
+          <li>
+            <span>Email</span>
+            <a href="mailto:{{ site.data.cv_ru.profile.contact.email }}">{{ site.data.cv_ru.profile.contact.email }}</a>
+          </li>
+          <li>
+            <span>LinkedIn</span>
+            <a href="{{ site.data.cv_ru.profile.contact.linkedin }}">{{ site.data.cv_ru.profile.contact.linkedin }}</a>
+          </li>
+          <li>
+            <span>GitHub</span>
+            <a href="{{ site.data.cv_ru.profile.contact.github }}">{{ site.data.cv_ru.profile.contact.github }}</a>
+          </li>
+          <li>
+            <span>YouTube</span>
+            <a href="{{ site.data.cv_ru.profile.contact.youtube }}">{{ site.data.cv_ru.profile.contact.youtube }}</a>
+          </li>
+          <li>
+            <span>X</span>
+            <a href="{{ site.data.cv_ru.profile.contact.x }}">{{ site.data.cv_ru.profile.contact.x }}</a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="cv-section">
+        <h2>Образование</h2>
+        {% for item in site.data.cv_ru.education %}
+          <div class="cv-entry">
+            <h3>{{ item.institution }}</h3>
+            <p class="role">{{ item.qualification }} · {{ item.period }}</p>
+          </div>
+        {% endfor %}
+      </section>
+
+      <section class="cv-section">
+        <h2>Профессиональный опыт</h2>
+        {% for employer in site.data.cv_ru.experience %}
+          <div class="cv-entry">
+            <div class="d-flex justify-content-between flex-wrap">
+              <h3>{{ employer.company }}</h3>
+              <span class="meta">{{ employer.location }}</span>
+            </div>
+            {% for position in employer.positions %}
+              <div class="mt-3" id="{{ position.anchor }}">
+                <p class="role mb-0">
+                  <strong>{{ position.title }}</strong> · {{ position.period }}
+                </p>
+                <ul>
+                  {% for item in position.highlights %}
+                    <li>{{ item }}</li>
+                  {% endfor %}
+                </ul>
+              </div>
+            {% endfor %}
+          </div>
+        {% endfor %}
+      </section>
+
+      <section class="cv-section">
+        <h2>Сертификаты</h2>
+      {% for item in site.data.cv_ru.certifications %}
+        <div class="cv-entry">
+          <h3>{{ item.name }}</h3>
+          <p class="role">{{ item.issuer }} · {{ item.year }}</p>
         </div>
-        <div class="mt-3">
-          <p class="role mb-0">
-            <strong>Старший инженер-программист</strong> · 2023 — настоящее время
-          </p>
-          <ul>
-            <li>Проектирую и создаю программные решения для важных повседневных задач.</li>
-            <li>Помогаю командам превращать неопределённые идеи в ясные и поддерживаемые системы.</li>
-          </ul>
+      {% endfor %}
+      </section>
+
+      <section class="cv-section">
+      {% for item in site.data.cv_ru.community %}
+        <div class="cv-entry">
+          <h3>{{ item.title }}</h3>
+          <p class="section-copy">{{ item.description }}</p>
         </div>
-        <div class="mt-3">
-          <p class="role mb-0"><strong>Инженер-программист</strong> · 2020 — 2023</p>
-          <ul>
-            <li>Разрабатывал продукты с вниманием к качеству, доступности и долгосрочному владению.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="cv-section">
-      <h2>Навыки</h2>
-      <ul class="skill-list">
-        <li>Проектирование программного обеспечения</li>
-        <li>Разработка веб-приложений</li>
-        <li>Техническое лидерство</li>
-        <li>Опыт разработчиков</li>
-        <li>Создание сообществ</li>
-        <li>Публичные выступления</li>
-      </ul>
-    </section>
-
-    <section class="cv-section">
-      <h2>Образование</h2>
-      <div class="cv-entry">
-        <h3>Добавьте информацию об образовании</h3>
-        <p class="role">Степень / квалификация · Год — год</p>
-      </div>
-    </section>
-
-    <section class="cv-section">
-      <h2>Сертификаты</h2>
-      <div class="cv-entry">
-        <h3>Добавьте сертификат</h3>
-        <p class="role">Организация · Год</p>
-      </div>
-    </section>
-
-    <section class="cv-section">
-      <h2>Сообщество</h2>
-      <div class="cv-entry">
-        <h3>Организатор сообщества и наставник</h3>
-        <p class="section-copy">Создаю возможности для инженеров встречаться, учиться и делиться опытом.</p>
-      </div>
-    </section>
-  </article>
+      {% endfor %}
+      </section>
+    </article>
+  </div>
 </div>

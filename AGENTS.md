@@ -18,7 +18,7 @@ This is a GitHub Pages-compatible Jekyll site for Aleksandr, using Bootstrap 5.3
 - `assets/css/style.scss` contains the custom design system and responsive styles.
 - `assets/js/theme.js` handles the Light/Dark/System theme preference.
 - jQuery 3.7.1 is loaded before `assets/js/theme.js`; use it for site interactions.
-- `_data/cv.yml` is the single source of truth for the English CV.
+- `_data/cv_en.yml` and `_data/cv_ru.yml` are the language-specific CV sources of truth.
 - `_data/i18n.yml` contains shared English/Russian interface labels.
 - `_data/navigation.yml` contains the top-level navigation item keys and localized URLs; labels come from `_data/i18n.yml`.
 - `index.markdown`, `cv.md`, and `speaking.md` are the English pages.
@@ -33,6 +33,7 @@ This is a GitHub Pages-compatible Jekyll site for Aleksandr, using Bootstrap 5.3
 - Keep the language control labelled `RU | EN`.
 - Use placeholders when personal details are not yet supplied; do not invent biographical facts.
 - Keep CV data in YAML rather than duplicating it in layouts where practical.
+- Keep `_data/cv_en.yml` and `_data/cv_ru.yml` structurally aligned when adding or changing CV content.
 
 ## Design conventions
 

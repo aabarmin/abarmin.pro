@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
     <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
   </head>
-  <body>
+  <body{% if page.scrollspy %} data-bs-spy="scroll" data-bs-target="#cv-timeline" data-bs-smooth-scroll="true" tabindex="0"{% endif %}>
     <header class="site-header">
       <nav class="navbar navbar-expand-md" aria-label="Primary navigation">
         <div class="container shell">
@@ -79,6 +79,9 @@
               </a>
               <a class="footer-social-link" href="https://www.youtube.com/@ABarmin" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
                 <i class="bi bi-youtube" aria-hidden="true"></i>
+              </a>
+              <a class="footer-social-link" href="https://www.linkedin.com/in/abarmin/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="bi bi-linkedin" aria-hidden="true"></i>
               </a>
               <a class="footer-social-link" href="#" aria-label="Telegram (coming soon)" title="Telegram coming soon">
                 <i class="bi bi-telegram" aria-hidden="true"></i>

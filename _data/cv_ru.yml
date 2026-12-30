@@ -1,0 +1,37 @@
+profile:
+  name: Александр Бармин
+  headline: Руководитель отдела, старший инженер-программист.
+  contact:
+    email: abarmin@pm.me
+    linkedin: https://www.linkedin.com/in/abarmin/
+    github: https://github.com/aabarmin
+    youtube: https://www.youtube.com/@ABarmin
+    x: https://x.com/AABarmin
+experience:
+  - company: Wise
+    location: Лондон, Великобритания
+    positions:
+      - title: Руководитель инженерной команды
+        period: 2026 — настоящее время
+        year: 2026
+        anchor: experience-2026
+        highlights:
+          - "Руководство проектированием и разработкой программных решений для важных повседневных задач."
+          - "Сотрудничество с командами разных направлений для превращения неопределённых идей в ясные и поддерживаемые системы."
+      - title: Старший инженер-программист
+        period: 2024 — 2026
+        year: 2024
+        anchor: experience-2024
+        highlights:
+          - "Разработка продуктов с вниманием к качеству, доступности и долгосрочному владению."
+education:
+  - institution: Добавьте информацию об образовании
+    qualification: Степень / квалификация
+    period: Год — год
+certifications:
+  - name: Добавьте сертификат
+    issuer: Организация
+    year: Год
+community:
+  - title: Организатор сообщества и наставник
+    description: "Создаю возможности для инженеров встречаться, учиться и делиться опытом."
