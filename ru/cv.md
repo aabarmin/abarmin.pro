@@ -32,9 +32,11 @@ scrollspy: true
     <article class="cv-content">
       <section class="cv-section">
         <h2>Кратко</h2>
-        <p class="section-copy mb-0">
-          {{ site.data.cv_ru.profile.summary }}
-        </p>
+        <ul class="cv-summary">
+          {% for item in site.data.cv_ru.profile.summary %}
+            <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
       </section>
 
       <section class="cv-section">
@@ -86,11 +88,22 @@ scrollspy: true
                 <p class="role mb-0">
                   <strong>{{ position.title }}</strong> · {{ position.period }}
                 </p>
+                {% if position.area %}<p class="meta">{{ position.area }}</p>{% endif %}
                 <ul>
                   {% for item in position.highlights %}
                     <li>{{ item }}</li>
                   {% endfor %}
                 </ul>
+                {% if position.projects %}
+                  {% for project in position.projects %}
+                    <h4>{{ project.name }}</h4>
+                    <ul>
+                      {% for item in project.highlights %}
+                        <li>{{ item }}</li>
+                      {% endfor %}
+                    </ul>
+                  {% endfor %}
+                {% endif %}
               </div>
             {% endfor %}
           </div>
@@ -105,6 +118,20 @@ scrollspy: true
           <p class="role">{{ item.issuer }} · {{ item.year }}</p>
         </div>
       {% endfor %}
+      </section>
+
+      <section class="cv-section">
+        <h2>Патенты</h2>
+        {% for item in site.data.cv_ru.patents %}
+          <p class="cv-list-item">{{ item }}</p>
+        {% endfor %}
+      </section>
+
+      <section class="cv-section">
+        <h2>Награды</h2>
+        {% for item in site.data.cv_ru.awards %}
+          <p class="cv-list-item">{{ item }}</p>
+        {% endfor %}
       </section>
 
       <section class="cv-section">
