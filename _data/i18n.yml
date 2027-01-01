@@ -1,0 +1,62 @@
+en:
+  site_title: Aleksandr Barmin
+  site_subtitle: Building better worlds with better software
+  language_name: English
+  switch_label: RU | EN
+  nav_home: Home
+  nav_cv: CV
+  nav_talks: Talks
+  nav_articles: Articles
+  articles_eyebrow: Writing
+  articles_title: Articles
+  articles_intro: Notes on software engineering, leadership, and the work around technology.
+  articles_read: Read article
+  articles_back: Back to articles
+  articles_source: Originally published at
+  theme_label: Toggle dark mode
+  footer_engine: Powered by Jekyll
+  talks_eyebrow: Talks & community
+  talks_title: Ideas grow in conversation.
+  talks_intro: I share practical ideas about software engineering and craftsmanship. Browse the talks below or visit my <a href="https://www.youtube.com/@ABarmin" target="_blank" rel="noopener noreferrer">YouTube channel</a> for the complete collection.
+  talks_categories: Categories
+  talks_category_intro: Browse talks from this playlist, or return to the
+  talks_archive_link: full talks archive
+  talks_playlist: Watch the YouTube playlist
+  talks_previous: Previous
+  talks_next: Next
+  talks_page_of: Page
+  talks_of: of
+  talks_back: Back to talks
+  talks_watch: Watch on YouTube
+  talks_preview_alt: Preview for
+ru:
+  site_title: Александр Бармин
+  site_subtitle: Building better worlds with better software
+  language_name: Русский
+  switch_label: RU | EN
+  nav_home: Главная
+  nav_cv: Резюме
+  nav_talks: Выступления
+  nav_articles: Статьи
+  articles_eyebrow: Публикации
+  articles_title: Статьи
+  articles_intro: Материалы о разработке программного обеспечения, лидерстве и работе вокруг технологий.
+  articles_read: Читать статью
+  articles_back: Вернуться к статьям
+  articles_source: Впервые опубликовано на сайте
+  theme_label: Переключить тёмную тему
+  footer_engine: Работает на Jekyll
+  talks_eyebrow: Выступления
+  talks_title: Идеи, которые заставляют задуматься
+  talks_intro: У меня есть много интересных докладов о разработке ПО и инженерной культуре. Вы можете найти записи всех выступлений на моем YouTube-канале.
+  talks_categories: Категории
+  talks_category_intro: Смотрите выступления из этого плейлиста или вернитесь в
+  talks_archive_link: полный архив выступлений
+  talks_playlist: Смотреть плейлист на YouTube
+  talks_previous: Назад
+  talks_next: Далее
+  talks_page_of: Страница
+  talks_of: из
+  talks_back: Вернуться к выступлениям
+  talks_watch: Смотреть на YouTube
+  talks_preview_alt: Превью

@@ -1,0 +1,69 @@
+---
+layout: default
+---
+
+{% if page.category_slug %}
+  {% assign category = site.data.talk_categories | where: "slug", page.category_slug | first %}
+{% endif %}
+{% assign locale = page.lang | default: 'en' %}
+{% assign words = site.data.i18n[locale] %}
+
+<div class="container shell">
+  <header class="page-hero">
+    <p class="eyebrow">{{ words.talks_eyebrow }}</p>
+    {% if category %}
+      <h1>{% if locale == 'ru' %}{{ category.name_ru }}{% else %}{{ category.name }}{% endif %}</h1>
+      <p>
+        {{ words.talks_category_intro }}
+        <a href="{% if locale == 'ru' %}{{ '/ru/talks/' | relative_url }}{% else %}{{ '/talks/' | relative_url }}{% endif %}">{{ words.talks_archive_link }}</a>.
+      </p>
+      <a class="button-quiet" href="{{ category.playlist_url }}" target="_blank" rel="noopener noreferrer">
+        {{ words.talks_playlist }}
+      </a>
+    {% else %}
+      <h1>{{ words.talks_title }}</h1>
+      <p>
+        {{ words.talks_intro }}
+      </p>
+    {% endif %}
+  </header>
+
+  <section class="editorial-section pt-4">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <p class="section-label">{{ words.talks_categories }}</p>
+        <ul class="talk-category-list">
+          {% for item in site.data.talk_categories %}
+            <li>
+              <a href="{% if locale == 'ru' %}{{ '/ru/talks/' | append: item.slug | append: '/' | relative_url }}{% else %}{{ '/talks/' | append: item.slug | append: '/' | relative_url }}{% endif %}">
+                {% if locale == 'ru' %}{{ item.name_ru }}{% else %}{{ item.name }}{% endif %}
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div class="col-lg-7">
+        {% for talk in paginator.posts %}
+          {% include talk-card.html talk=talk %}
+        {% endfor %}
+
+        {% if paginator.total_pages > 1 %}
+            <nav class="talk-pagination" aria-label="{{ words.talks_eyebrow }}">
+            {% if paginator.previous_page_path %}
+              <a class="button-quiet" href="{{ paginator.previous_page_path | relative_url }}">{{ words.talks_previous }}</a>
+            {% else %}
+              <span class="button-quiet is-disabled">{{ words.talks_previous }}</span>
+            {% endif %}
+            <span class="talk-pagination-status">{{ words.talks_page_of }} {{ paginator.page }} {{ words.talks_of }} {{ paginator.total_pages }}</span>
+            {% if paginator.next_page_path %}
+              <a class="button-quiet" href="{{ paginator.next_page_path | relative_url }}">{{ words.talks_next }}</a>
+            {% else %}
+              <span class="button-quiet is-disabled">{{ words.talks_next }}</span>
+            {% endif %}
+          </nav>
+        {% endif %}
+      </div>
+    </div>
+  </section>
+</div>

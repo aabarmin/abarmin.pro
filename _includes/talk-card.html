@@ -1,0 +1,22 @@
+{% assign talk_title = include.talk.title %}
+{% assign talk_description = include.talk.description %}
+{% if page.lang == 'ru' %}
+  {% assign talk_title = include.talk.title_ru | default: include.talk.title %}
+  {% assign talk_description = include.talk.description_ru | default: include.talk.description %}
+{% endif %}
+
+<article class="talk-card">
+  <a class="talk-card-preview" href="{{ include.talk.url | relative_url }}">
+    <img src="{{ include.talk.thumbnail | relative_url }}" alt="{{ words.talks_preview_alt }} {{ talk_title }}" loading="lazy">
+  </a>
+  <div class="talk-card-body">
+    <p class="meta">{{ include.talk.published | date: "%d %B %Y" }}</p>
+    <h2><a href="{{ include.talk.url | relative_url }}">{{ talk_title }}</a></h2>
+    <div class="talk-description text-body-secondary">
+      {{ talk_description | markdownify | replace: '<a href="', '<a target="_blank" rel="nofollow noopener noreferrer" href="' }}
+    </div>
+    <a class="talk-youtube-link" href="{{ include.talk.youtube_url }}" target="_blank" rel="noopener noreferrer">
+      🎥 {{ words.talks_watch }}
+    </a>
+  </div>
+</article>

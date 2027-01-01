@@ -1,0 +1,11 @@
+{% assign article_title = include.article.title %}
+{% if page.lang == 'ru' %}
+  {% assign article_title = include.article.title_ru | default: include.article.title %}
+{% endif %}
+
+<article class="article-card">
+  <p class="meta">{{ include.article.published | date: "%d %B %Y" }}</p>
+  <h2><a href="{{ include.article.url | relative_url }}">{{ article_title }}</a></h2>
+  <p>{{ include.article.description }}</p>
+  <a class="button-quiet" href="{{ include.article.url | relative_url }}">{{ words.articles_read }}</a>
+</article>

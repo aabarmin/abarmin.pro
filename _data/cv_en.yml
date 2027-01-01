@@ -1,0 +1,115 @@
+profile:
+  name: Aleksandr Barmin
+  headline: Engineering Lead, Senior Software Engineer
+  summary:
+    - 15+ years in software engineering and architecture.
+    - 7+ years leading engineering teams.
+    - Delivered complex and business-critical solutions in fintech, legal, and enterprise content management.
+  contact:
+    email: abarmin@pm.me
+    linkedin: https://www.linkedin.com/in/abarmin/
+    github: https://github.com/aabarmin
+    youtube: https://www.youtube.com/@ABarmin
+    x: https://x.com/AABarmin
+
+experience:
+  - company: Wise PLC
+    description: Money transfer service.
+    location: London, UK
+    positions:
+      - title: Engineering Lead
+        period: 2026 — Present
+        year: 2026
+        anchor: experience-2026
+        area: Transaction Processing
+        highlights:
+          - Built subscription management capabilities that generated additional revenue in 2026 through feature adoption and gave customers a single place to manage recurring payments.
+          - Launched Visa Click to Pay support, increasing tokenisation adoption and increasing the average number of transactions per customer.
+          - Enabled automatic syncing of Wise Business card transactions with Xero, streamlining expense tracking and reducing manual reconciliation.
+          - Built an API foundation for automated dispute processing, enabling customer self-service flows that reduced customer support workload.
+          - Improved delivery predictability and engineering efficiency by establishing shared development conventions and AI-agent instructions for Claude and Codex.
+      - title: Senior Software Engineer
+        period: 2024 — 2026
+        year: 2024
+        anchor: experience-2024
+        area: Transaction Processing
+        highlights:
+          - Built and improved reliable transaction-processing capabilities for Wise customers.
+  - company: Santander UK / EPAM Systems
+    description: Retail and commercial bank, one of the largest financial institutions in the world.
+    location: London, UK
+    positions:
+      - title: Technical Lead, Solution Architect, Product Owner at Santander UK; Chief Software Engineer I at EPAM Systems
+        period: 2021 — 2024
+        year: 2021
+        anchor: experience-2021
+        area: Digital Onboarding Solution
+        highlights:
+          - Led the architecture and development of Santander UK’s digital onboarding solution, managing an engineering team and coordinating delivery across multiple teams. The solution is live and used by customers across the UK and Spain.
+          - Reduced lead time by 7–10% by designing a reusable microservices architecture.
+          - Developed bank-wide reusable components for observability, exception handling, retries, encryption, key rotation, and token signing.
+          - Established a software development lifecycle focused on engineering best practices and test-driven development.
+  - company: Thomson Reuters / EPAM Systems
+    description: A multinational media and information services company providing legal solutions.
+    location: United Kingdom
+    positions:
+      - title: Technical Lead and Solution Architect at Thomson Reuters; Chief Software Engineer at EPAM Systems
+        period: 2017 — 2021
+        year: 2017
+        anchor: experience-2017
+        area: Divergence Tracker between EU and Acquis UK Legislation
+        highlights:
+          - Led development of the Divergence Tracker, working directly with business stakeholders and leading the engineering team through delivery.
+          - Reduced publication time from two weeks to two days through performance improvements.
+          - Implemented automated content validation, enabling 99% of content to be processed to expected quality standards without manual intervention.
+          - Expanded support for additional content types, extending the product’s market reach.
+        projects:
+          - name: Westlaw International, content editor’s workbench
+            highlights:
+            - Established an SDLC with CI/CD practices, reducing lead time by 35% and average defect rates by 30%.
+            - Revamped the built-in rich-text editor, significantly improving the end-user experience.
+  - company: ITCorp
+    description: System integrator and developer of OEM versions of an enterprise content management system.
+    location: Russia
+    positions:
+      - title: Technical Lead and Solution Architect
+        period: 2010 — 2017
+        year: 2010
+        anchor: experience-2010
+        area: BLogic ECM on IBM FileNet and IBM Domino
+        highlights:
+          - Designed and built a document archiving solution from the ground up.
+          - Developed a domain-specific object-oriented framework, significantly reducing development time.
+
+education:
+  - institution: PhD in Computer Science
+    qualification: Thesis on information retrieval and enterprise search
+    period: 2011 — 2015
+  - institution: Master’s Degree
+    qualification: Reengineering of business processes
+    period: 2014 — 2016
+  - institution: Engineer
+    qualification: Applied computer science in the economy, with honours
+    period: 2006 — 2011
+
+certifications:
+  - name: AWS Solutions Architect — Associate
+    issuer: Amazon Web Services
+    year: Certified
+  - name: AWS Developer — Associate
+    issuer: Amazon Web Services
+    year: Certified
+  - name: AWS SysOps Administrator — Associate
+    issuer: Amazon Web Services
+    year: Certified
+
+patents:
+  - Subsystem for automated generation of documents in the OpenDocument format using XSLT based on the content of the web portal — copyright registration #2016662834.
+  - Plugin for the Protégé ontology editor for fuzzy search during project management — copyright registration #2017618069.
+
+awards:
+  - Impact 2019 and 2020 “Value Creator” — EPAM CEO Award.
+  - Customer Appreciation 2020 — Thomson Reuters Award.
+  - ASE Impact 2022 and ASE Contributor 2022 — EPAM Advanced Software Engineering Award.
+  - WeAreCommunity Top Speaker 2023 — WeAreCommunity platform.
+  - Grant for young scientists — Russian Foundation for Basic Research, 2016.

@@ -1,0 +1,118 @@
+profile:
+  name: Александр Бармин
+  headline: Руководитель, инженер-программист.
+  summary:
+    - Более 15 лет в разработке архитектуры и программного обеспечения.
+    - Более 7 лет опыта руководства командами разработки.
+    - Опыт разработки решений в финтехе, LegalTech и ECM.
+  contact:
+    email: abarmin@pm.me
+    linkedin: https://www.linkedin.com/in/abarmin/
+    github: https://github.com/aabarmin
+    youtube: https://www.youtube.com/@ABarmin
+    x: https://x.com/AABarmin
+
+experience:
+  - company: Wise PLC
+    description: Сервис международных денежных переводов.
+    location: Лондон, Великобритания
+    positions:
+      - title: Руководитель команды разработки
+        period: 2026 — настоящее время
+        year: 2026
+        anchor: experience-2026
+        area: Обработка транзакций
+        highlights:
+          - Создал решение для управления подписками.
+          - Интеграция с Visa Click to Pay. 
+          - Реализовал автоматическую синхронизацию транзакций между Wise Business и Xero.
+          - Создал API для автоматической обработки споров.
+          - Повысил предсказуемость и эффективность разработки благодаря общим инженерным практикам и инструкциям для AI-агентов Claude и Codex.
+      - title: Старший инженер-программист
+        period: 2024 — 2026
+        year: 2024
+        anchor: experience-2024
+        area: Обработка транзакций
+        highlights:
+          - Разрабатывал и улучшал надежные решения для обработки транзакций в Wise.
+  - company: Santander UK / EPAM Systems
+    description: Розничный и коммерческий банк, один из крупнейших финансовых институтов мира.
+    location: Лондон, Великобритания
+    positions:
+      - title: Руководитель разработки, архитектор решений и владелец продукта в Santander UK; Chief Software Engineer в EPAM Systems
+        period: 2021 — 2024
+        year: 2021
+        anchor: experience-2021
+        area: Решение для онлайн онбординга
+        highlights:
+          - Руководил разработкой архитектурой и решения для онлайн онбординга.
+          - Сократил lead time на 7–10%, спроектировав микросервисную архитектуру.
+          - Разработал общебанковские компоненты для надежной коммуникации между микросервисами. 
+          - Выстроил жизненный цикл разработки программного обеспечения с фокусом на инженерные практики и TDD.
+  - company: Thomson Reuters / EPAM Systems
+    description: Международная компания в сфере медиа и информационных сервисов, предоставляющая юридические решения.
+    location: Великобритания
+    positions:
+      - title: Технический руководитель и архитектор решений в Thomson Reuters; Chief Software Engineer в EPAM Systems
+        period: 2017 — 2021
+        year: 2017
+        anchor: experience-2017
+        area: Divergence Tracker для законодательства ЕС и Великобритании
+        highlights:
+          - Руководил разработкой Divergence Tracker, работал напрямую с бизнес-заказчиками и руководил командой разработки.
+          - Сократил время публикации документов с двух недель до двух дней.
+          - Внедрил автоматическую проверку качества контента, что позволило обрабатывать ~99% всех документов в полностью автоматическом режиме.
+        projects:
+          - name: Westlaw International, рабочее место редактора контента
+            highlights:
+              - Переработал встроенный rich-text редактор, что существенно упростило работу редакторов документов.
+              - Выстроил SDLC и CI/CD, сократив lead time на 35% и среднее количество дефектов на 30%.
+  - company: ITCorp
+    description: Системный интегратор и разработчик OEM-версий системы электронного документооборота.
+    location: Россия
+    positions:
+      - title: Технический руководитель и архитектор решений
+        period: 2010 — 2017
+        year: 2010
+        anchor: experience-2010
+        area: BLogic ECM на платформах IBM FileNet и IBM Domino
+        highlights:
+          - Спроектировал и создал решение для оперативного и архивного хранения.
+          - Разработал предметно-ориентированный фреймворк для разработки СЭД.
+
+education:
+  - institution: Кандидат технических наук
+    qualification: Диссертация посвящена информационному поиску
+    period: 2011 — 2015
+  - institution: Магистр информатики
+    qualification: Реинжиниринг бизнес-процессов
+    period: 2014 — 2016
+  - institution: Инженер
+    qualification: Прикладная информатика в экономике, с отличием
+    period: 2006 — 2011
+
+certifications:
+  - name: AWS Solutions Architect — Associate
+    issuer: Amazon Web Services
+    year: Сертификат
+  - name: AWS Developer — Associate
+    issuer: Amazon Web Services
+    year: Сертификат
+  - name: AWS SysOps Administrator — Associate
+    issuer: Amazon Web Services
+    year: Сертификат
+
+community:
+  - title: Организатор сообщества и наставник
+    description: Создаю сообщества для инженеров где можно учиться и обмениваться опытом.
+
+patents:
+  - Подсистема автоматической генерации документов в формате OpenDocument с использованием XSLT на основе содержимого веб-портала — регистрация ПО #2016662834.
+  - Плагин для редактора онтологий Protégé с нечётким поиском для управления проектами — регистрация ПО #2017618069.
+
+awards:
+  - Impact 2019 и 2020 «Value Creator» — премия CEO EPAM.
+  - Customer Appreciation 2020 — премия Thomson Reuters.
+  - ASE Impact 2022 и ASE Contributor 2022 — премия EPAM Advanced Software Engineering.
+  - WeAreCommunity Top Speaker 2023 — платформа WeAreCommunity.
+  - Грант для молодых учёных — РФФИ, 2016.
