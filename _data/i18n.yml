@@ -6,7 +6,6 @@ en:
   nav_home: Home
   nav_cv: CV
   nav_talks: Talks
-  nav_articles: Articles
   theme_label: Toggle dark mode
   footer_engine: Powered by Jekyll
   talks_eyebrow: Talks & community
@@ -31,7 +30,6 @@ ru:
   nav_home: Главная
   nav_cv: Резюме
   nav_talks: Выступления
-  nav_articles: Статьи
   theme_label: Переключить тёмную тему
   footer_engine: Работает на Jekyll
   talks_eyebrow: Выступления
