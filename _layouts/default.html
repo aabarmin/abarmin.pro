@@ -15,6 +15,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ page_description | escape }}">
     <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link
+      rel="alternate"
+      type="application/atom+xml"
+      title="{{ words.site_title | escape }} feed"
+      href="{{ '/feed.xml' | absolute_url }}"
+    >
     <meta property="og:type" content="{{ page_type }}">
     <meta property="og:title" content="{{ page_title | escape }}">
     <meta property="og:description" content="{{ page_description | escape }}">
@@ -112,6 +118,9 @@
               </a>
               <a class="footer-social-link" href="#" aria-label="Telegram (coming soon)" title="Telegram coming soon">
                 <i class="bi bi-telegram" aria-hidden="true"></i>
+              </a>
+              <a class="footer-social-link" href="{{ '/feed.xml' | relative_url }}" aria-label="RSS feed" title="RSS feed">
+                <i class="bi bi-rss" aria-hidden="true"></i>
               </a>
             </p>
           </div>

@@ -8,6 +8,13 @@ lang: en-GB
 plugins:
   - jekyll-paginate-v2
   - jekyll-feed
+  - jekyll-sitemap
+
+feed:
+  path: /feed/posts.xml
+  collections:
+    - talks
+    - articles
 
 collections:
   talks:
