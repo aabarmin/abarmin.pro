@@ -2,7 +2,7 @@
 description: |-
   🧑‍💻 Лайвкодинг - собираем логи и метрики с приложения, написанного на Spring Boot. Логи в Loki, метрики в Prometheus, все смотрим в Grafana. Заодно быстро познакомимся со Spring Boot Actuator и Buildpacks.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: i-aYhJEnhqY
 title: 'Spring Boot Observability - Weekly Tips #14'
 thumbnail: "/assets/images/talks/i-aYhJEnhqY.jpg"

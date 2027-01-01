@@ -2,7 +2,7 @@
 description: |-
   🧑‍💻 Лайвкодинг - сегодня пишем кастомный сериализатор и десериализатор для Jackson в Spring Boot, а потом тестируем с помощью тестового слоя @JsonTest.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: 1xIBwav1HqI
 title: 'Jackson and Spring Boot - Weekly Tips #3'
 thumbnail: "/assets/images/talks/1xIBwav1HqI.jpg"

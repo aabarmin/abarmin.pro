@@ -5,7 +5,7 @@ description: |-
   - Spring Security OAuth2 Client - добавляем и настраиваем зависимость.
   - Смотрим на то, как это работает под капотом.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: z0BVYIVwUNk
 title: 'Google Login and Spring Security - Weekly Tips #17'
 thumbnail: "/assets/images/talks/z0BVYIVwUNk.jpg"

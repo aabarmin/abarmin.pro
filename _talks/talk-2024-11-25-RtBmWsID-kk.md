@@ -2,7 +2,7 @@
 description: |-
   Еще одна сложная задача на написание собственного ограниченного движка регулярных выражений. Сначала попробуем применить наиболее логичный подход - класс Pattern, затем реализуем тривиальное решение, а затем решение на базе динамического программирования.
 
-  Ссылка на задачу - https://leetcode.com/problems/wildcard-matching/
+  Ссылка на задачу - [https://leetcode.com/problems/wildcard-matching/](https://leetcode.com/problems/wildcard-matching/)
 id: RtBmWsID-kk
 title: 'Wildcard Matching - [LEET] Code with me #43'
 thumbnail: "/assets/images/talks/RtBmWsID-kk.jpg"

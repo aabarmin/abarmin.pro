@@ -2,7 +2,7 @@
 description: |-
   Задача на динамическое программирование. Иногда кажется, что самые быстрые алгоритмы на LeetCode это далеко не самые правильные или подходящие, поэтому рассмотрим сначала хороший алгоритм, а потом быстрый.
 
-  Ссылка на задачу - https://leetcode.com/problems/jump-game-ii/
+  Ссылка на задачу - [https://leetcode.com/problems/jump-game-ii/](https://leetcode.com/problems/jump-game-ii/)
 id: U1h4RtRiblM
 title: 'Jump Game II - [LEET] Code with me #44'
 thumbnail: "/assets/images/talks/U1h4RtRiblM.jpg"

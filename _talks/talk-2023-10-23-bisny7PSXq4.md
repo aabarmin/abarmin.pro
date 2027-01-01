@@ -2,7 +2,7 @@
 description: |-
   Moving forward with solving LeetCode coding challenges - one of the hardest challenges so far.
 
-  The challenge - https://leetcode.com/problems/regular-expression-matching/
+  The challenge - [https://leetcode.com/problems/regular-expression-matching/](https://leetcode.com/problems/regular-expression-matching/)
 id: bisny7PSXq4
 title: "[LEET] Code with me #10 (Regular Expression Matching)"
 thumbnail: "/assets/images/talks/bisny7PSXq4.jpg"

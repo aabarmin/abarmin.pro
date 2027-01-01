@@ -2,9 +2,9 @@
 description: |-
   Moving forward with solving LeetCode coding challenges - convert roman numbers to integers.
 
-  🌐 LeetCode: https://leetcode.com/problems/roman-to-integer/
+  🌐 LeetCode: [https://leetcode.com/problems/roman-to-integer/](https://leetcode.com/problems/roman-to-integer/)
 
-  🐙 Solution on GitHub: https://github.com/aabarmin/aabarmin/blob/main/blog/leet-code-with-me/e13-roman-to-integer.md
+  🐙 Solution on GitHub: [https://github.com/aabarmin/aabarmin/blob/main/blog/leet-code-with-me/e13-roman-to-integer.md](https://github.com/aabarmin/aabarmin/blob/main/blog/leet-code-with-me/e13-roman-to-integer.md)
 id: TrqgbVXfhZk
 title: "[LEET] Code with me #13 (Roman to Integer)"
 thumbnail: "/assets/images/talks/TrqgbVXfhZk.jpg"

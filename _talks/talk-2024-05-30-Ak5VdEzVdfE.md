@@ -2,7 +2,7 @@
 description: |-
   🧑‍💻 Лайвкодинг - продолжаем с Jooq и выполняем агрегацию записей и извлекаем записи из связанных таблиц.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: Ak5VdEzVdfE
 title: 'Jooq Joins - Weekly Tips #6'
 thumbnail: "/assets/images/talks/Ak5VdEzVdfE.jpg"

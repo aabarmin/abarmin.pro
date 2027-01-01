@@ -2,7 +2,7 @@
 description: |-
   Задачка уровня Hard на поиск первого положительного пропуска в массиве. Рассмотрим два решения - очевидное и оптимальное, используем циклическую сортировку.
 
-  Ссылка на задачу - https://leetcode.com/problems/first-missing-positive/
+  Ссылка на задачу - [https://leetcode.com/problems/first-missing-positive/](https://leetcode.com/problems/first-missing-positive/)
 id: Z2jSATlGP-M
 title: 'First Missing Positive - [LEET] Code with me #40'
 thumbnail: "/assets/images/talks/Z2jSATlGP-M.jpg"

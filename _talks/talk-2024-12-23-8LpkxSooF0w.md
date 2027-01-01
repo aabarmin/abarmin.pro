@@ -2,7 +2,7 @@
 description: |-
   Группируем анаграммы вместе. Анаграммы - слова, которые могут быть преобразованы друг в друга путем перестановки букв в них. Очевидное решение с сортировкой работает, но не дает достаточной производительности, поэтому напишем свой несложный алгоритм хеширования.
 
-  Ссылка на задачу - https://leetcode.com/problems/group-anagrams/
+  Ссылка на задачу - [https://leetcode.com/problems/group-anagrams/](https://leetcode.com/problems/group-anagrams/)
 id: 8LpkxSooF0w
 title: 'Group Anagrams - [LEET] Code with me #47'
 thumbnail: "/assets/images/talks/8LpkxSooF0w.jpg"

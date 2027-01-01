@@ -2,7 +2,7 @@
 description: |-
   Сегодня рассмотрим две задачи на генерацию перестановок. Обе решаются сходным образом - с использованием алгоритма backtracking.
 
-  Ссылка на задачу - https://leetcode.com/problems/permutations
+  Ссылка на задачу - [https://leetcode.com/problems/permutations](https://leetcode.com/problems/permutations)
 id: I-3XWzVXhSM
 title: 'Permutations - [LEET] Code with me #45'
 thumbnail: "/assets/images/talks/I-3XWzVXhSM.jpg"

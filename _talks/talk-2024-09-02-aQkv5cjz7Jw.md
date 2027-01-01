@@ -2,7 +2,7 @@
 description: |-
   Непростая задача про скобки - посчитать длину подстроки с валидными открывающимися-закрывающимися скобками. На удивление, подход со стеком не дает ожидаемой производительности, поэтому используем подход с динамическим программированием.
 
-  Ссылка на задачу - https://leetcode.com/problems/longest-valid-parentheses/description/
+  Ссылка на задачу - [https://leetcode.com/problems/longest-valid-parentheses/description/](https://leetcode.com/problems/longest-valid-parentheses/description/)
 id: aQkv5cjz7Jw
 title: 'Longest valid Parentheses - [LEET] Code with me #31'
 thumbnail: "/assets/images/talks/aQkv5cjz7Jw.jpg"

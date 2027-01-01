@@ -2,7 +2,7 @@
 description: |-
   🧑‍💻 Лайвкодинг - заключительное видео о тестирование спринговых приложений. В этот раз пишем end-to-end тест с использованием @SpringBootTest, WireMock и Test Containers.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: BLP-ce0r6Ck
 title: 'Spring Boot Test - Weekly Tips #13'
 thumbnail: "/assets/images/talks/BLP-ce0r6Ck.jpg"

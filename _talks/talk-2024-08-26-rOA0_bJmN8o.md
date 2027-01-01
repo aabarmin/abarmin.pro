@@ -2,7 +2,7 @@
 description: |-
   Задача, которая выглядит как стандартный sliding window внезапно не решается, но оно и понятно - уровень-то hard! В связи с этим будем делать улучшенное скользящее окно.
 
-  Ссылка на задачу - https://leetcode.com/problems/substring-with-concatenation-of-all-words/description/
+  Ссылка на задачу - [https://leetcode.com/problems/substring-with-concatenation-of-all-words/description/](https://leetcode.com/problems/substring-with-concatenation-of-all-words/description/)
 id: rOA0_bJmN8o
 title: 'Substring with concatenation of all words - [LEET] Code with me #29'
 thumbnail: "/assets/images/talks/rOA0_bJmN8o.jpg"

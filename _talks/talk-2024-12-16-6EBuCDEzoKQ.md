@@ -2,7 +2,7 @@
 description: |-
   Задача на поворот двухмерного изображения.
 
-  Ссылка на задачу - https://leetcode.com/problems/rotate-image/
+  Ссылка на задачу - [https://leetcode.com/problems/rotate-image/](https://leetcode.com/problems/rotate-image/)
 id: 6EBuCDEzoKQ
 title: 'Rotate Image - [LEET] Code with me #46'
 thumbnail: "/assets/images/talks/6EBuCDEzoKQ.jpg"

@@ -6,7 +6,7 @@ description: |-
   - хранение учетных записей пользователей в памяти и в базе данных;
   - базовая авторизация на основе полномочий.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: j_yCJxzJNPw
 title: 'Spring Security Basics - Weekly Tips #15'
 thumbnail: "/assets/images/talks/j_yCJxzJNPw.jpg"

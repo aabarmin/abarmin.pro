@@ -1,10 +1,10 @@
 ---
 description: |-
   Вот какие статьи я прочитал на этой неделе и делаюсь с вами:
-  - 👷‍♂️ QueryDSL vs JPA Criteria - https://www.baeldung.com/jpa-criteria-querydsl-differences
-  - 👷‍♂️ Structured Logging in Java - https://www.baeldung.com/java-structured-logging
-  - 👷‍♂️ Intro into gRPC with Spring Boot - https://www.baeldung.com/spring-boot-grpc
-  - 👷‍♂️ Sharing Memory between JVMs - https://www.baeldung.com/java-sharing-memory-between-jvms
+  - 👷‍♂️ QueryDSL vs JPA Criteria - [https://www.baeldung.com/jpa-criteria-querydsl-differences](https://www.baeldung.com/jpa-criteria-querydsl-differences)
+  - 👷‍♂️ Structured Logging in Java - [https://www.baeldung.com/java-structured-logging](https://www.baeldung.com/java-structured-logging)
+  - 👷‍♂️ Intro into gRPC with Spring Boot - [https://www.baeldung.com/spring-boot-grpc](https://www.baeldung.com/spring-boot-grpc)
+  - 👷‍♂️ Sharing Memory between JVMs - [https://www.baeldung.com/java-sharing-memory-between-jvms](https://www.baeldung.com/java-sharing-memory-between-jvms)
 id: wWXzrCkyMJw
 title: 'Weekly Links #28'
 thumbnail: "/assets/images/talks/wWXzrCkyMJw.jpg"

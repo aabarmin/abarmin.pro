@@ -2,7 +2,7 @@
 description: |-
   🧑‍💻 Лайвкодинг - сегодня это кастомизация библиотеки Jackson для сериализации и десериализации иерархии объектов.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: JD2jnVtcqUQ
 title: 'Jackson Serialization and Deserialization - Weekly Tips #2'
 thumbnail: "/assets/images/talks/JD2jnVtcqUQ.jpg"

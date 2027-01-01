@@ -2,7 +2,7 @@
 description: |-
   🧑‍💻 Лайвкодинг - используем Jooq для работы с базой данных.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: TAwUit-_IYU
 title: 'Jooq Basics - Weekly Tips #5'
 thumbnail: "/assets/images/talks/TAwUit-_IYU.jpg"

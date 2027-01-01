@@ -2,7 +2,7 @@
 description: |-
   🧑‍💻 Лайвкодинг - продолжаем разбираться со внутренностями Spring Framework и сегодня будет добавлять Bean Post Processor, Bean Factory Post Processor, Bean Definition Reader Post Processor.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: RjdS08YiYoU
 title: 'Configuring Spring Context - Weekly Tips #8'
 thumbnail: "/assets/images/talks/RjdS08YiYoU.jpg"

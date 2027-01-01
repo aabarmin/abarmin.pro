@@ -2,7 +2,7 @@
 description: |-
   🧑‍💻 Лайвкодинг - разбираемся как использовать Flyway для миграции схемы базы данных.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: XCAqzar2EG0
 title: 'Database scheme migration with Flyway - Weekly Tips #4'
 thumbnail: "/assets/images/talks/XCAqzar2EG0.jpg"

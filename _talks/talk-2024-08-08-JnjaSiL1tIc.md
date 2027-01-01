@@ -6,7 +6,7 @@ description: |-
   - @WithMockUser & @PreAuthotrised.
   - И другие важные для авторизации внутренности.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: JnjaSiL1tIc
 title: 'Spring Security Authorisation - Weekly Tips #16'
 thumbnail: "/assets/images/talks/JnjaSiL1tIc.jpg"

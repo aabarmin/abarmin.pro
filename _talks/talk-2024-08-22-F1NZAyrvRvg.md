@@ -2,7 +2,7 @@
 description: |-
   Сегодня решаем коварную задачку с LeetCode на деление двух целых чисел без использования операции деления. К счастью, в Java есть операция битового сдвига.
 
-  Ссылка на задачу - https://leetcode.com/problems/divide-two-integers/description/
+  Ссылка на задачу - [https://leetcode.com/problems/divide-two-integers/description/](https://leetcode.com/problems/divide-two-integers/description/)
 id: F1NZAyrvRvg
 title: 'Divide two Integers - [LEET] Code with me #28'
 thumbnail: "/assets/images/talks/F1NZAyrvRvg.jpg"

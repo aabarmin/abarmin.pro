@@ -2,7 +2,7 @@
 description: |-
   Проверяем судоку на валидность. Есть решать задачку в лоб, ровно так, как написано в условии, то добиться высоких результатов, ожидаемо, не получится. Подход без использования вспомогательных структур данных позволяет получить 100% результат и именно его будем реализовывать.
 
-  Ссылка на задачу - https://leetcode.com/problems/valid-sudoku/
+  Ссылка на задачу - [https://leetcode.com/problems/valid-sudoku/](https://leetcode.com/problems/valid-sudoku/)
 id: wnj1nWJuth4
 title: 'Valid Sudoku - [LEET] Code with me #35'
 thumbnail: "/assets/images/talks/wnj1nWJuth4.jpg"

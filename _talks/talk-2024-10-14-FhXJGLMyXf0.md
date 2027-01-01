@@ -2,7 +2,7 @@
 description: |-
   Несложная задачка с очень сложным описанием - реализуем алгоритм RLE (run-length encoding) или кодирование длин серий. Разберемся с условием и реализуем.
 
-  Ссылка на задачу - https://leetcode.com/problems/count-and-say/
+  Ссылка на задачу - [https://leetcode.com/problems/count-and-say/](https://leetcode.com/problems/count-and-say/)
 id: FhXJGLMyXf0
 title: 'Count and Say - [LEET] Code with me #37'
 thumbnail: "/assets/images/talks/FhXJGLMyXf0.jpg"

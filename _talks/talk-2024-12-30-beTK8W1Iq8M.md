@@ -2,7 +2,7 @@
 description: |-
   Реализуем функцию возведения в степень без использования стандартной библиотеки. Для повышения производительности воспользуемся знаниями из школьного курса алгебры.
 
-  Ссылка на задачу - https://leetcode.com/problems/powx-n/
+  Ссылка на задачу - [https://leetcode.com/problems/powx-n/](https://leetcode.com/problems/powx-n/)
 id: beTK8W1Iq8M
 title: 'Pow x ^ n - [LEET] Code with me #48'
 thumbnail: "/assets/images/talks/beTK8W1Iq8M.jpg"

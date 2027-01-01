@@ -2,7 +2,7 @@
 description: |-
   🧑‍💻 Лайвкодинг - сегодня это кастомизация библиотеки Gson для сериализации и десериализации иерархии объектов.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: nCLKsuQzuXk
 title: 'Gson Serialization and Deserialization - Weekly Tips #1'
 thumbnail: "/assets/images/talks/nCLKsuQzuXk.jpg"

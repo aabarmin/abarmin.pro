@@ -2,7 +2,7 @@
 description: |-
   🧑‍💻 Лайвкодинг - второе видео про JWT. В этот раз будем создавать JWT через Spring Authorization Server, посмотрим как используется JWKS для проверки подписей токенов и как можно сделать multitenancy для разных issuer-ов.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: 9-Vwmeev3ek
 title: 'JWT and Spring Authorization Server - Weekly Tips #19'
 thumbnail: "/assets/images/talks/9-Vwmeev3ek.jpg"

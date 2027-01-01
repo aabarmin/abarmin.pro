@@ -2,7 +2,7 @@
 description: |-
   В прошлый раз проверяли судоку на валидность, в этот раз будем решать с использованием алгоритма backtracking.
 
-  Ссылка на задачу - https://leetcode.com/problems/sudoku-solver/
+  Ссылка на задачу - [https://leetcode.com/problems/sudoku-solver/](https://leetcode.com/problems/sudoku-solver/)
 id: LylUBIQcs-w
 title: 'Sudoku Solver - [LEET] Code with me #36'
 thumbnail: "/assets/images/talks/LylUBIQcs-w.jpg"

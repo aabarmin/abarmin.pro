@@ -6,7 +6,7 @@
     <p class="meta">{{ include.talk.published | date: "%d %B %Y" }}</p>
     <h2><a href="{{ include.talk.youtube_url }}" target="_blank" rel="noopener noreferrer">{{ include.talk.title }}</a></h2>
     <div class="talk-description text-body-secondary">
-      {{ include.talk.description | markdownify }}
+      {{ include.talk.description | markdownify | replace: '<a href="', '<a target="_blank" rel="nofollow noopener noreferrer" href="' }}
     </div>
   </div>
 </article>

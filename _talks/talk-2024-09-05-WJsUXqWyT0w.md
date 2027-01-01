@@ -5,7 +5,7 @@ description: |-
   - PlainJWT, SignedJWT, и EncryptedJWT как три последовательно усложняющихся способа защититься от перехвата и подмены токена.
   - RSA & AES - ключики и подписи.
 
-  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
+  💻 Код примера доступен на GitHub - [https://github.com/aabarmin/ab-examples](https://github.com/aabarmin/ab-examples)
 id: WJsUXqWyT0w
 title: 'JWT and Spring Security - Weekly Tips #18'
 thumbnail: "/assets/images/talks/WJsUXqWyT0w.jpg"

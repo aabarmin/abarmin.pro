@@ -2,9 +2,9 @@
 description: |-
   Решаем задачку с LeetCode - Valid Parentheses
 
-  🌐 LeetCode: https://leetcode.com/problems/valid-parentheses/
+  🌐 LeetCode: [https://leetcode.com/problems/valid-parentheses/](https://leetcode.com/problems/valid-parentheses/)
 
-  🐙 Решение на GitHub: https://github.com/aabarmin/aabarmin/blob/main/blog/leet-code-with-me/e20-valid-parentheses.md
+  🐙 Решение на GitHub: [https://github.com/aabarmin/aabarmin/blob/main/blog/leet-code-with-me/e20-valid-parentheses.md](https://github.com/aabarmin/aabarmin/blob/main/blog/leet-code-with-me/e20-valid-parentheses.md)
 id: QNmoufy3pjQ
 title: 'Valid Parentheses - [LEET] Code with me #20'
 thumbnail: "/assets/images/talks/QNmoufy3pjQ.jpg"
