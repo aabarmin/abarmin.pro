@@ -3,6 +3,7 @@ description: Software engineer, community builder and lifelong learner.
 baseurl: ""
 url: "https://abarmin.pro"
 lang: en-GB
+google_analytics: "G-QTQCYEHQLJ"
 
 # Build settings
 plugins:
