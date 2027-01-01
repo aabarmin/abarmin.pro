@@ -41,6 +41,9 @@ jobs:
           gem install html-proofer --no-document --version '~> 5.0'
           htmlproofer ./_site --disable-external --allow-hash-href
 
+      - name: Check generated page metadata
+        run: ruby script/check_metadata.rb
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
