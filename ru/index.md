@@ -18,6 +18,7 @@ translation_url: /
         </p>
         <div class="d-flex gap-4 flex-wrap mt-4">
           <a class="btn button-oxford" href="{{ '/ru/talks/' | relative_url }}">Мои выступления</a>
+          <a class="button-quiet" href="{{ '/ru/articles/' | relative_url }}">Статьи</a>
           <a class="button-quiet" href="{{ '/ru/cv/' | relative_url }}">Опыт</a>
         </div>
       </div>

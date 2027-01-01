@@ -12,6 +12,8 @@ plugins:
 collections:
   talks:
     output: true
+  articles:
+    output: true
 
 defaults:
   - scope:
@@ -20,6 +22,12 @@ defaults:
     values:
       layout: talk
       permalink: /talks/:name/
+  - scope:
+      path: "_articles"
+      type: articles
+    values:
+      layout: article
+      permalink: /articles/:name/
 
 sass:
   style: compressed

@@ -1,0 +1,38 @@
+---
+layout: default
+---
+
+{% assign locale = page.lang | default: 'en' %}
+{% assign words = site.data.i18n[locale] %}
+
+<div class="container shell">
+  <header class="page-hero">
+    <p class="eyebrow">{{ words.articles_eyebrow }}</p>
+    <h1>{{ words.articles_title }}</h1>
+    <p>{{ words.articles_intro }}</p>
+  </header>
+
+  <section class="editorial-section pt-4">
+    <div class="articles-list">
+      {% for article in paginator.posts %}
+        {% include article-card.html article=article %}
+      {% endfor %}
+    </div>
+
+    {% if paginator.total_pages > 1 %}
+      <nav class="talk-pagination" aria-label="{{ words.articles_title }}">
+        {% if paginator.previous_page_path %}
+          <a class="button-quiet" href="{{ paginator.previous_page_path | relative_url }}">{{ words.talks_previous }}</a>
+        {% else %}
+          <span class="button-quiet is-disabled">{{ words.talks_previous }}</span>
+        {% endif %}
+        <span class="talk-pagination-status">{{ words.talks_page_of }} {{ paginator.page }} {{ words.talks_of }} {{ paginator.total_pages }}</span>
+        {% if paginator.next_page_path %}
+          <a class="button-quiet" href="{{ paginator.next_page_path | relative_url }}">{{ words.talks_next }}</a>
+        {% else %}
+          <span class="button-quiet is-disabled">{{ words.talks_next }}</span>
+        {% endif %}
+      </nav>
+    {% endif %}
+  </section>
+</div>

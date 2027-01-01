@@ -16,6 +16,7 @@ translation_url: /ru/
         </p>
         <div class="d-flex gap-4 flex-wrap mt-4">
           <a class="btn button-oxford" href="{{ '/talks/' | relative_url }}">My talks</a>
+          <a class="button-quiet" href="{{ '/articles/' | relative_url }}">Articles</a>
           <a class="button-quiet" href="{{ '/cv/' | relative_url }}">Experience</a>
         </div>
       </div>

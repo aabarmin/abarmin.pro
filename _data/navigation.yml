@@ -5,6 +5,8 @@ en:
     url: /cv/
   - key: nav_talks
     url: /talks/
+  - key: nav_articles
+    url: /articles/
 ru:
   - key: nav_home
     url: /ru/
@@ -12,3 +14,5 @@ ru:
     url: /ru/cv/
   - key: nav_talks
     url: /ru/talks/
+  - key: nav_articles
+    url: /ru/articles/

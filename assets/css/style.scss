@@ -376,6 +376,57 @@ a {
   width: 100%;
 }
 
+.articles-list {
+  display: grid;
+  gap: 2rem;
+  max-width: 52rem;
+}
+
+.article-card {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 2rem;
+}
+
+.article-card h2 {
+  font-size: 1.5rem;
+  margin: .35rem 0 .75rem;
+}
+
+.article-card h2 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.article-page {
+  max-width: 52rem;
+}
+
+.article-content {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  padding-bottom: 2rem;
+}
+
+.article-content img {
+  height: auto;
+  max-width: 100%;
+}
+
+.article-content figure,
+.article-content .image-box {
+  margin-left: 0;
+  margin-right: 0;
+  max-width: 100%;
+  width: 100% !important;
+}
+
+.article-source {
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: .9rem;
+  padding: 1rem 0 4rem;
+}
+
 .talk-card-body h2 {
   font-size: 1.35rem;
   font-weight: 700;

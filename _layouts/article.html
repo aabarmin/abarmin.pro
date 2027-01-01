@@ -1,0 +1,28 @@
+---
+layout: default
+---
+
+{% assign locale = page.lang | default: 'en' %}
+{% assign words = site.data.i18n[locale] %}
+{% assign article_title = page.title %}
+{% if locale == 'ru' %}
+  {% assign article_title = page.title_ru | default: page.title %}
+{% endif %}
+
+<article class="container shell article-page">
+  <header class="page-hero">
+    <p class="eyebrow">{{ words.articles_eyebrow }}</p>
+    <h1>{{ article_title }}</h1>
+    <p class="meta">{{ page.published | date: "%d %B %Y" }}</p>
+    <a class="button-quiet" href="{% if locale == 'ru' %}{{ '/ru/articles/' | relative_url }}{% else %}{{ '/articles/' | relative_url }}{% endif %}">{{ words.articles_back }}</a>
+  </header>
+
+  <div class="article-content">
+    {{ content }}
+  </div>
+
+  <p class="article-source">
+    {{ words.articles_source }}
+    <a href="{{ page.source_url }}" target="_blank" rel="nofollow noopener noreferrer">{{ page.source_url }}</a>
+  </p>
+</article>
