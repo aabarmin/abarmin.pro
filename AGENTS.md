@@ -21,9 +21,10 @@ This is a GitHub Pages-compatible Jekyll site for Aleksandr, using Bootstrap 5.3
 - `_data/cv_en.yml` and `_data/cv_ru.yml` are the language-specific CV sources of truth.
 - `_data/i18n.yml` contains shared English/Russian interface labels.
 - `_data/navigation.yml` contains the top-level navigation item keys and localized URLs; labels come from `_data/i18n.yml`.
-- `index.markdown`, `cv.md`, and `speaking.md` are the English pages.
+- `index.markdown`, `cv.md`, and `talks/index.html` are the English pages.
 - `ru/` contains the Russian equivalents at `/ru/`, `/ru/cv/`, and `/ru/speaking/`.
-- The English talks page is published at `/talks/` (its source file remains `speaking.md` until the content migration is complete).
+- The English talks pages are published at `/talks/` and use `_layouts/talks.html`.
+- Talks are stored as `_talks/talk-YYYY-MM-DD-ID.md` collection documents.
 
 ## Content and language conventions
 
@@ -33,6 +34,7 @@ This is a GitHub Pages-compatible Jekyll site for Aleksandr, using Bootstrap 5.3
 - Keep the language control labelled `RU | EN`.
 - Use placeholders when personal details are not yet supplied; do not invent biographical facts.
 - Keep CV data in YAML rather than duplicating it in layouts where practical.
+- Pagination is provided by `jekyll-paginate-v2` during the GitHub Actions build; do not add manually numbered pagination pages.
 - Keep `_data/cv_en.yml` and `_data/cv_ru.yml` structurally aligned when adding or changing CV content.
 
 ## Design conventions

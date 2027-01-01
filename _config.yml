@@ -6,9 +6,22 @@ lang: en-GB
 
 # Build settings
 plugins:
+  - jekyll-paginate-v2
   - jekyll-feed
+
+collections:
+  talks:
+    output: true
+
 sass:
   style: compressed
+
+pagination:
+  enabled: true
+  per_page: 5
+  sort_field: published
+  sort_reverse: true
+  permalink: "/page/:num/"
 
 # Exclude from processing.
 # The following items will not be processed, by default.

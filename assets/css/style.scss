@@ -318,6 +318,105 @@ a {
   padding: 1.35rem 0;
 }
 
+.talk-card {
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 0;
+}
+
+.talk-category-list {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+.talk-category-list li {
+  border-top: 1px solid var(--border);
+  padding: .7rem 0;
+}
+
+.talk-category-list a {
+  color: var(--text);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.talk-category-list a:hover {
+  color: var(--link);
+}
+
+.talk-card-preview {
+  display: block;
+  overflow: hidden;
+  position: relative;
+}
+
+.talk-card-preview img {
+  aspect-ratio: 16 / 9;
+  display: block;
+  object-fit: cover;
+  transition: transform .3s ease;
+  width: 100%;
+}
+
+.talk-card-preview:hover img {
+  transform: scale(1.02);
+}
+
+.talk-card-play {
+  align-items: center;
+  background: var(--primary);
+  border-radius: 50%;
+  bottom: 1rem;
+  color: var(--bg);
+  display: flex;
+  font-size: 1.5rem;
+  height: 3rem;
+  justify-content: center;
+  position: absolute;
+  right: 1rem;
+  width: 3rem;
+}
+
+.talk-card-body {
+  padding-top: 1rem;
+}
+
+.talk-card-body h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -.025em;
+  margin: .35rem 0 .6rem;
+}
+
+.talk-card-body h2 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.talk-pagination {
+  align-items: center;
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: 1.5rem;
+  justify-content: space-between;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+}
+
+.talk-pagination-status {
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+.talk-pagination .is-disabled {
+  border-bottom-color: var(--border);
+  color: var(--muted);
+}
+
+.talk-card-body h2 a:hover {
+  color: var(--link);
+}
+
 .feature:last-child,
 .talk:last-child {
   border-bottom: 1px solid var(--border);
