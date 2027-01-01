@@ -359,6 +359,23 @@ a {
   padding-top: 1rem;
 }
 
+.talk-page {
+  max-width: 52rem;
+}
+
+.talk-page-content {
+  display: grid;
+  gap: 1.5rem;
+  padding-bottom: 4rem;
+}
+
+.talk-page-image {
+  aspect-ratio: 16 / 9;
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
 .talk-card-body h2 {
   font-size: 1.35rem;
   font-weight: 700;
@@ -392,6 +409,13 @@ a {
 
 .talk-description li + li {
   margin-top: .25rem;
+}
+
+.talk-youtube-link {
+  display: inline-block;
+  font-size: .9rem;
+  font-weight: 500;
+  margin-top: 1rem;
 }
 
 .talk-pagination {

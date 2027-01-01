@@ -13,6 +13,14 @@ collections:
   talks:
     output: true
 
+defaults:
+  - scope:
+      path: "_talks"
+      type: talks
+    values:
+      layout: talk
+      permalink: /talks/:name/
+
 sass:
   style: compressed
 

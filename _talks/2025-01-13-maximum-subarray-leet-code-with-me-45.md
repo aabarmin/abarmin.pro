@@ -1,0 +1,14 @@
+---
+description: |-
+  Ищем подмассив произвольной длинный с максимальной суммой. Задача решается с использованием скользящего окна или алгоритма Кадано. Также разберем рекурсивный подход, основанный на идее divide and conquer.
+
+  Ссылка на задачу - [https://leetcode.com/problems/maximum-subarray/](https://leetcode.com/problems/maximum-subarray/)
+title: 'Maximum Subarray - [LEET] Code with me #45'
+thumbnail: "/assets/images/talks/ny214buuKqo.jpg"
+youtube_url: https://www.youtube.com/watch?v=ny214buuKqo
+category: "[LEET] Code with me"
+categories:
+- leet-code-with-me
+playlist_url: https://www.youtube.com/playlist?list=PLvo_NnRjK7R3KQHzvFYQw44t4hsOEhfJX
+published: 2025-01-13
+---

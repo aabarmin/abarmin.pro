@@ -1,0 +1,33 @@
+---
+layout: default
+---
+
+<article class="container shell talk-page">
+  <header class="page-hero">
+    <p class="eyebrow">{{ page.category }}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="meta">{{ page.published | date: "%d %B %Y" }}</p>
+    <a class="button-quiet" href="{{ '/talks/' | relative_url }}">Back to talks</a>
+  </header>
+
+  <div class="talk-page-content">
+    <img
+      class="talk-page-image"
+      src="{{ page.thumbnail | relative_url }}"
+      alt="Preview for {{ page.title }}"
+    >
+
+    <div class="talk-description">
+      {{ page.description | markdownify | replace: '<a href="', '<a target="_blank" rel="nofollow noopener noreferrer" href="' }}
+    </div>
+
+    <a
+      class="talk-youtube-link"
+      href="{{ page.youtube_url }}"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      🎥 Watch on YouTube
+    </a>
+  </div>
+</article>

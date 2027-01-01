@@ -24,7 +24,7 @@ This is a GitHub Pages-compatible Jekyll site for Aleksandr, using Bootstrap 5.3
 - `index.markdown`, `cv.md`, and `talks/index.html` are the English pages.
 - `ru/` contains the Russian equivalents at `/ru/`, `/ru/cv/`, and `/ru/speaking/`.
 - The English talks pages are published at `/talks/` and use `_layouts/talks.html`.
-- Talks are stored as `_talks/talk-YYYY-MM-DD-ID.md` collection documents.
+- Talks are stored as `_talks/YYYY-MM-DD-talk-title.md` collection documents. YouTube links are stored in each document's `youtube_url` field.
 
 ## Content and language conventions
 
