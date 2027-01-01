@@ -1,0 +1,16 @@
+---
+id: ahIhhRn-KS0
+title: 'Weekly links #13 (#Java #JPA #Google #Guava)'
+description: I'm sharing links which I find interesting this week but this time not
+  only links but also my thoughts about them. * How to provide information about the
+  backend environment to frontend clients - https://advancedweb.hu/how-to-provide-information-about-the-backend-environment-to-frontend-clients/
+  * Reading and Writing files with Guava IO - https://www.baeldung.com/guava-write-to-file-read-from-file
+  * Equals() and H…
+thumbnail: "/assets/images/talks/ahIhhRn-KS0.jpg"
+youtube_url: https://www.youtube.com/watch?v=ahIhhRn-KS0
+category: Weekly Links
+categories:
+- weekly-links
+playlist_url: https://www.youtube.com/playlist?list=PLvo_NnRjK7R1iQ085YDD9UVxsHy9u4MDu
+published: 2023-07-31
+---

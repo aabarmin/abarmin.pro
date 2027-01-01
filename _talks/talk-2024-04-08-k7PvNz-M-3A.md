@@ -1,0 +1,17 @@
+---
+id: k7PvNz-M-3A
+title: 'Weekly Links #25 (#spring #loki #hibernate)'
+description: "Вот какие статьи я прочитал на этой неделе и делаюсь с вами: * \U0001F477‍♂️
+  Logging in Spring Boot with Loki - https://www.baeldung.com/spring-boot-loki-grafana-logging
+  * \U0001F477‍♂️ How GitHub uses merge queue to ship hundreds of changes every day
+  - https://github.blog/2024-03-06-how-github-uses-merge-queue-to-ship-hundreds-of-changes-every-day/
+  * \U0001F477‍♂️ How to persist additional attributes for an association with JPA
+  and Hiberna…"
+thumbnail: "/assets/images/talks/k7PvNz-M-3A.jpg"
+youtube_url: https://www.youtube.com/watch?v=k7PvNz-M-3A
+category: Weekly Links
+categories:
+- weekly-links
+playlist_url: https://www.youtube.com/playlist?list=PLvo_NnRjK7R1iQ085YDD9UVxsHy9u4MDu
+published: 2024-04-08
+---

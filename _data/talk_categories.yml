@@ -4,3 +4,21 @@
 - name: My Talks
   slug: my-talks
   playlist_url: https://www.youtube.com/playlist?list=PLvo_NnRjK7R1lhvS_ua0TEo0pOl5XaaFC
+- name: Spring Internals
+  slug: spring-internals
+  playlist_url: https://www.youtube.com/playlist?list=PLvo_NnRjK7R1eHiophuLaZ0kGmgm8G5wb
+- name: Weekly Tips
+  slug: weekly-tips
+  playlist_url: https://www.youtube.com/playlist?list=PLvo_NnRjK7R1OgafET4rJHwFkeftxR2BH
+- name: '[LIVE] Code with me'
+  slug: live-code-with-me
+  playlist_url: https://www.youtube.com/playlist?list=PLvo_NnRjK7R3_ir7CXi2c5j5Sq-kWHaox
+- name: '[LEET] Code with me'
+  slug: leet-code-with-me
+  playlist_url: https://www.youtube.com/playlist?list=PLvo_NnRjK7R3KQHzvFYQw44t4hsOEhfJX
+- name: Weekly Links
+  slug: weekly-links
+  playlist_url: https://www.youtube.com/playlist?list=PLvo_NnRjK7R1iQ085YDD9UVxsHy9u4MDu
+- name: Talks with me - Видео со мной
+  slug: talks-with-me
+  playlist_url: https://www.youtube.com/playlist?list=PLvo_NnRjK7R2fCGnYHIRqgYQGjWi9w21k
