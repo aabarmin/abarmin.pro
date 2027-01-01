@@ -22,7 +22,7 @@ This is a GitHub Pages-compatible Jekyll site for Aleksandr, using Bootstrap 5.3
 - `_data/i18n.yml` contains shared English/Russian interface labels.
 - `_data/navigation.yml` contains the top-level navigation item keys and localized URLs; labels come from `_data/i18n.yml`.
 - `index.markdown`, `cv.md`, and `talks/index.html` are the English pages.
-- `ru/` contains the Russian equivalents at `/ru/`, `/ru/cv/`, and `/ru/speaking/`.
+- `ru/` contains the Russian equivalents at `/ru/`, `/ru/cv/`, and `/ru/talks/`.
 - The English talks pages are published at `/talks/` and use `_layouts/talks.html`.
 - Talks are stored as `_talks/YYYY-MM-DD-talk-title.md` collection documents. YouTube links are stored in each document's `youtube_url` field.
 
@@ -36,6 +36,7 @@ This is a GitHub Pages-compatible Jekyll site for Aleksandr, using Bootstrap 5.3
 - Keep CV data in YAML rather than duplicating it in layouts where practical.
 - Pagination is provided by `jekyll-paginate-v2` during the GitHub Actions build; do not add manually numbered pagination pages.
 - Keep `_data/cv_en.yml` and `_data/cv_ru.yml` structurally aligned when adding or changing CV content.
+- Talks use one shared collection. Add optional `title_ru` and `description_ru` front matter fields for Russian translations; Russian layouts fall back to English until translations are provided.
 
 ## Design conventions
 

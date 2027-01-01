@@ -9,6 +9,20 @@ en:
   nav_articles: Articles
   theme_label: Toggle dark mode
   footer_engine: Powered by Jekyll
+  talks_eyebrow: Talks & community
+  talks_title: Ideas grow in conversation.
+  talks_intro: I share practical ideas about software engineering and craftsmanship. Browse the talks below or visit my <a href="https://www.youtube.com/@ABarmin" target="_blank" rel="noopener noreferrer">YouTube channel</a> for the complete collection.
+  talks_categories: Categories
+  talks_category_intro: Browse talks from this playlist, or return to the
+  talks_archive_link: full talks archive
+  talks_playlist: Watch the YouTube playlist
+  talks_previous: Previous
+  talks_next: Next
+  talks_page_of: Page
+  talks_of: of
+  talks_back: Back to talks
+  talks_watch: Watch on YouTube
+  talks_preview_alt: Preview for
 ru:
   site_title: Александр Бармин
   site_subtitle: Building better worlds with better software
@@ -20,3 +34,17 @@ ru:
   nav_articles: Статьи
   theme_label: Переключить тёмную тему
   footer_engine: Работает на Jekyll
+  talks_eyebrow: Выступления
+  talks_title: Идеи, которые заставляют задуматься
+  talks_intro: У меня есть много интересных докладов о разработке ПО и инженерной культуре. Вы можете найти записи всех выступлений на моем YouTube-канале.
+  talks_categories: Категории
+  talks_category_intro: Смотрите выступления из этого плейлиста или вернитесь в
+  talks_archive_link: полный архив выступлений
+  talks_playlist: Смотреть плейлист на YouTube
+  talks_previous: Назад
+  talks_next: Далее
+  talks_page_of: Страница
+  talks_of: из
+  talks_back: Вернуться к выступлениям
+  talks_watch: Смотреть на YouTube
+  talks_preview_alt: Превью

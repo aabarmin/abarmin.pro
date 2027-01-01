@@ -42,3 +42,4 @@ pagination:
 exclude:
   - vendor
   - node_modules
+  - _talks/TEMPLATE.md

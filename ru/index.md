@@ -17,7 +17,7 @@ translation_url: /
           которые делают жизнь людей лучше.
         </p>
         <div class="d-flex gap-4 flex-wrap mt-4">
-          <a class="btn button-oxford" href="{{ '/ru/speaking/' | relative_url }}">Мои выступления</a>
+          <a class="btn button-oxford" href="{{ '/ru/talks/' | relative_url }}">Мои выступления</a>
           <a class="button-quiet" href="{{ '/ru/articles/' | relative_url }}">Статьи</a>
           <a class="button-quiet" href="{{ '/ru/cv/' | relative_url }}">Опыт</a>
         </div>
@@ -90,7 +90,7 @@ translation_url: /
           принимать. В своих выступлениях я рассказываю о проблемах и опыте, который я приобрел
           решая эти проблемы. 
         </p>
-        <a class="button-quiet" href="{{ '/ru/speaking/' | relative_url }}">Мои выступления</a>
+        <a class="button-quiet" href="{{ '/ru/talks/' | relative_url }}">Мои выступления</a>
       </div>
     </div>
   </div>
