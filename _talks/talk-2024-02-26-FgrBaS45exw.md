@@ -1,10 +1,12 @@
 ---
+description: |-
+  Вот какие статьи я прочитал на этой неделе и делаюсь с вами:
+  - 👷‍♂️ How to cascade deletes with Spring and Hibernate events - https://vladmihalcea.com/cascade-delete-hibernate-events/
+  - 👷‍♂️ Table partitioning with Spring and Hibernate - https://vladmihalcea.com/table-partitioning-spring-hibernate/
+  - 👷‍♂️ How to check existence of multiple values in SQL - https://blog.jooq.org/an-efficient-way-to-check-for-existence-of-multiple-values-in-sql/
+  - 🧋 Top most detected issues in Java Projects - https://foojay.io/today/top-most-detected-issues-in-java-projects/
 id: FgrBaS45exw
-title: 'Weekly Links #19 (#Spring #Hibernate #SQL #JPA #Code #Smell)'
-description: "Вот какие статьи я прочитал на этой неделе и делаюсь с вами: * \U0001F477‍♂️
-  How to cascade deletes with Spring and Hibernate events - https://vladmihalcea.com/cascade-delete-hibernate-events/
-  * \U0001F477‍♂️ Table partitioning with Spring and Hibernate - https://vladmihalcea.com/table-partitioning-spring-hibernate/
-  * \U0001F477‍♂️ How to check existence of multiple values in SQL - https://blog.jooq.org/an-efficient-way-to-check-for-existen…"
+title: 'Weekly Links #19'
 thumbnail: "/assets/images/talks/FgrBaS45exw.jpg"
 youtube_url: https://www.youtube.com/watch?v=FgrBaS45exw
 category: Weekly Links

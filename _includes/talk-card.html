@@ -1,11 +1,12 @@
 <article class="talk-card">
   <a class="talk-card-preview" href="{{ include.talk.youtube_url }}" target="_blank" rel="noopener noreferrer">
     <img src="{{ include.talk.thumbnail | relative_url }}" alt="Preview for {{ include.talk.title }}" loading="lazy">
-    <span class="talk-card-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
   </a>
   <div class="talk-card-body">
     <p class="meta">{{ include.talk.published | date: "%d %B %Y" }}</p>
     <h2><a href="{{ include.talk.youtube_url }}" target="_blank" rel="noopener noreferrer">{{ include.talk.title }}</a></h2>
-    <p class="mb-0 text-body-secondary">{{ include.talk.description }}</p>
+    <div class="talk-description text-body-secondary">
+      {{ include.talk.description | markdownify }}
+    </div>
   </div>
 </article>

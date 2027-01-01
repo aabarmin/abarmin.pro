@@ -346,35 +346,13 @@ a {
 
 .talk-card-preview {
   display: block;
-  overflow: hidden;
-  position: relative;
 }
 
 .talk-card-preview img {
   aspect-ratio: 16 / 9;
   display: block;
   object-fit: cover;
-  transition: transform .3s ease;
   width: 100%;
-}
-
-.talk-card-preview:hover img {
-  transform: scale(1.02);
-}
-
-.talk-card-play {
-  align-items: center;
-  background: var(--primary);
-  border-radius: 50%;
-  bottom: 1rem;
-  color: var(--bg);
-  display: flex;
-  font-size: 1.5rem;
-  height: 3rem;
-  justify-content: center;
-  position: absolute;
-  right: 1rem;
-  width: 3rem;
 }
 
 .talk-card-body {
@@ -391,6 +369,29 @@ a {
 .talk-card-body h2 a {
   color: var(--text);
   text-decoration: none;
+}
+
+.talk-description {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.talk-description p {
+  margin-bottom: .75rem;
+}
+
+.talk-description p:last-child {
+  margin-bottom: 0;
+}
+
+.talk-description ul,
+.talk-description ol {
+  margin: .5rem 0 .75rem;
+  padding-left: 1.35rem;
+}
+
+.talk-description li + li {
+  margin-top: .25rem;
 }
 
 .talk-pagination {

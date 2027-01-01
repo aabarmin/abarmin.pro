@@ -1,7 +1,8 @@
 ---
+description: |-
+  Talk the talks - Как идеи и слова спикеров влияют на ИТ-сообщество
 id: ZyRgIvYWKQE
 title: Speakers Slam - Talk the talks - про ответственность спикеров
-description: Talk the talks - Как идеи и слова спикеров влияют на ИТ-сообщество
 thumbnail: "/assets/images/talks/ZyRgIvYWKQE.jpg"
 youtube_url: https://www.youtube.com/watch?v=ZyRgIvYWKQE
 category: Talks with me - Видео со мной

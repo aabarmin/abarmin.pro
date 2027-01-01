@@ -1,7 +1,8 @@
 ---
+description: |-
+  Обсуждаем самые холиварные темы в Java в канун 2022г.
 id: YRfR43de5vM
 title: Java Оливье
-description: Обсуждаем самые холиварные темы в Java в канун 2022г.
 thumbnail: "/assets/images/talks/YRfR43de5vM.jpg"
 youtube_url: https://www.youtube.com/watch?v=YRfR43de5vM
 category: Talks with me - Видео со мной

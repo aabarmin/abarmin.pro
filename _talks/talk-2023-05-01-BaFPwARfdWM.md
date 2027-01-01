@@ -1,7 +1,8 @@
 ---
+description: |-
+
 id: BaFPwARfdWM
 title: Miniq Backstage with Aleksandr Barmin
-description: ''
 thumbnail: "/assets/images/talks/BaFPwARfdWM.jpg"
 youtube_url: https://www.youtube.com/watch?v=BaFPwARfdWM
 category: Talks with me - Видео со мной

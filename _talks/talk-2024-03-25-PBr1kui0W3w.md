@@ -1,11 +1,12 @@
 ---
+description: |-
+  Вот какие статьи я прочитал на этой неделе и делаюсь с вами:
+  - 🧋 Don’t install MacOS 14.4 if you write Java - https://blogs.oracle.com/java/post/java-on-macos-14-4
+  - 🧋 Sebastian Daschner dotfiles tour - https://blog.sebastian-daschner.com/entries/dotfiles-tour
+  - 🧋 The benefit of Qualitative metrics - https://martinfowler.com/articles/measuring-developer-productivity-humans.html
+  - 👷‍♂️ Spring two level cache - https://www.baeldung.com/spring-two-level-cache
 id: PBr1kui0W3w
-title: 'Weekly Links #23 (#java #macos #spring #metrics)'
-description: "Вот какие статьи я прочитал на этой неделе и делаюсь с вами: * \U0001F9CB
-  Don’t install MacOS 14.4 if you write Java - https://blogs.oracle.com/java/post/java-on-macos-14-4
-  * \U0001F9CB Sebastian Daschner dotfiles tour - https://blog.sebastian-daschner.com/entries/dotfiles-tour
-  * \U0001F9CB The benefit of Qualitative metrics - https://martinfowler.com/articles/measuring-developer-productivity-humans.html
-  * \U0001F477‍♂️ Spring two level cache - http…"
+title: 'Weekly Links #23'
 thumbnail: "/assets/images/talks/PBr1kui0W3w.jpg"
 youtube_url: https://www.youtube.com/watch?v=PBr1kui0W3w
 category: Weekly Links

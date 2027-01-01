@@ -1,11 +1,10 @@
 ---
+description: |-
+  🧑‍💻 Лайвкодинг - сегодня это кастомизация библиотеки Gson для сериализации и десериализации иерархии объектов.
+
+  💻 Код примера доступен на GitHub - https://github.com/aabarmin/ab-examples
 id: nCLKsuQzuXk
-title: 'Gson Serialization and Deserialization - Weekly Tips #1 (#livecoding #google
-  #gson #json)'
-description: "\U0001F9D1‍\U0001F4BB Лайвкодинг - сегодня это кастомизация библиотеки
-  Gson для сериализации и десериализации иерархии объектов. \U0001F4BB Код примера
-  доступен на GitHub - https://github.com/aabarmin/ab-examples \U0001F680 Делитесь
-  мнением о новом формате в комментариях."
+title: 'Gson Serialization and Deserialization - Weekly Tips #1'
 thumbnail: "/assets/images/talks/nCLKsuQzuXk.jpg"
 youtube_url: https://www.youtube.com/watch?v=nCLKsuQzuXk
 category: Weekly Tips
