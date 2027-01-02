@@ -111,7 +111,7 @@ begin
   failures << "sitemap.xml: duplicate URLs" unless sitemap_urls.uniq.length == sitemap_urls.length
   failures << "sitemap.xml: contains non-absolute URL" unless sitemap_urls.all? { |url| absolute_url?(url) }
   sitemap_urls.each do |url|
-    if url.include?("/page/") || url.include?("/api/") || url.match?(%r{/llms|/robots\.txt|/sitemap\.xml})
+    if url.include?("/page/") || url.include?("/api/") || url.include?("/assets/") || url.include?("index.html") || url.match?(%r{/llms|/robots\.txt|/sitemap\.xml})
       failures << "sitemap.xml: contains excluded URL #{url}"
     end
   end
