@@ -1,0 +1,91 @@
+---
+permalink: /llms-full.txt
+---
+# {{ site.title }}
+
+> {{ site.description }}
+
+## Author
+
+{{ site.data.cv_en.profile.name }} is {{ site.data.cv_en.profile.headline | downcase }}. His work focuses on software engineering, architecture, technical leadership, and building useful engineering communities.
+
+{% for item in site.data.cv_en.profile.summary %}- {{ item }}
+{% endfor %}
+
+## Curriculum vitae
+
+### Contact
+
+- Email: {{ site.data.cv_en.profile.contact.email }}
+- LinkedIn: {{ site.data.cv_en.profile.contact.linkedin }}
+- GitHub: {{ site.data.cv_en.profile.contact.github }}
+- YouTube: {{ site.data.cv_en.profile.contact.youtube }}
+- X: {{ site.data.cv_en.profile.contact.x }}
+
+### Professional experience
+
+{% for employer in site.data.cv_en.experience %}
+#### {{ employer.company }} — {{ employer.location }}
+
+{{ employer.description }}
+
+{% for position in employer.positions %}
+##### {{ position.title }} — {{ position.period }}
+
+{% if position.area %}Area: {{ position.area }}
+
+{% endif %}{% for item in position.highlights %}- {{ item }}
+{% endfor %}
+{% for project in position.projects %}
+###### {{ project.name }}
+
+{% for item in project.highlights %}- {{ item }}
+{% endfor %}
+{% endfor %}
+{% endfor %}
+{% endfor %}
+### Education
+
+{% for item in site.data.cv_en.education %}- **{{ item.institution }}** — {{ item.qualification }} ({{ item.period }})
+{% endfor %}
+### Certifications
+
+{% for item in site.data.cv_en.certifications %}- **{{ item.name }}** — {{ item.issuer }} ({{ item.year }})
+{% endfor %}
+### Patents
+
+{% for item in site.data.cv_en.patents %}- {{ item }}
+{% endfor %}
+### Honours and awards
+
+{% for item in site.data.cv_en.awards %}- {{ item }}
+{% endfor %}
+
+## Published articles
+
+{% assign articles = site.articles | sort: 'published' | reverse %}{% for article in articles %}
+### {{ article.title }}
+
+- Published: {{ article.published | date: '%Y-%m-%d' }}
+- Canonical source: {{ article.source_url }}
+- Website URL: {{ article.url | absolute_url }}
+
+{{ article.content }}
+
+---
+{% endfor %}
+## Conference talks
+
+{% assign talks = site.talks | sort: 'published' | reverse %}{% for talk in talks %}
+### {{ talk.title }}
+
+- Date: {{ talk.published | date: '%Y-%m-%d' }}
+- Category: {{ talk.category }}
+- Website URL: {{ talk.url | absolute_url }}
+- Video: {{ talk.youtube_url }}
+{% if talk.playlist_url %}- Playlist: {{ talk.playlist_url }}
+{% endif %}
+{{ talk.description }}
+
+---
+{% endfor %}
