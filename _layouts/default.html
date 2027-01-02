@@ -17,6 +17,18 @@
     <link rel="canonical" href="{{ page.url | absolute_url }}">
     <link
       rel="alternate"
+      type="application/json"
+      title="Public API"
+      href="{{ '/api/v1/index.json' | relative_url }}"
+    >
+    <link
+      rel="alternate"
+      type="text/plain"
+      title="LLM-friendly content"
+      href="{{ '/llms.txt' | relative_url }}"
+    >
+    <link
+      rel="alternate"
       type="application/atom+xml"
       title="{{ words.site_title | escape }} feed"
       href="{{ '/feed.xml' | absolute_url }}"
