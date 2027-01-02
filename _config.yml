@@ -29,12 +29,14 @@ defaults:
     values:
       layout: talk
       permalink: /talks/:name/
+      content_lang: en
   - scope:
       path: "_articles"
       type: articles
     values:
       layout: article
       permalink: /articles/:name/
+      content_lang: ru
 
 sass:
   style: compressed

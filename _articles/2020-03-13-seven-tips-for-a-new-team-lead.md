@@ -5,6 +5,7 @@ description: Семь практических советов для начин�
 published: 2020-03-13
 source_url: https://klever.blog/tips-for-team-leaders/
 lang: en
+content_lang: ru
 ---
 
 ![]({{ '/assets/images/articles/seven-tips-for-a-new-team-lead-1.png' | relative_url }})

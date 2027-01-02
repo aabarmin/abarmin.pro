@@ -5,11 +5,16 @@ permalink: /llms.txt
 
 > {{ site.description }} Aleksandr Barmin's personal website contains his professional CV, software engineering articles, and conference talks.
 
+Areas of expertise: {{ site.data.expertise | join: ', ' }}.
+
+Author entity: {{ site.url | append: site.baseurl | append: '/#person' }}
+
 Base URL: {{ site.url }}{{ site.baseurl }}/
 
 ## About
 
 - [Curriculum vitae]({{ '/cv/' | absolute_url }}): Full professional experience, education, certifications, patents, and awards.
+- [Professional experience]({{ '/cv/' | absolute_url }}): Current role, employment history, education, certifications, patents, and awards.
 - [Complete LLM-friendly site content]({{ '/llms-full.txt' | absolute_url }}): The CV, article text, and talk details in one Markdown-oriented document.
 
 ## Contacts
@@ -30,9 +35,9 @@ Base URL: {{ site.url }}{{ site.baseurl }}/
 
 ## Articles
 
-{% assign articles = site.articles | sort: 'published' | reverse %}{% for article in articles %}- [{{ article.title }}]({{ article.url | absolute_url }})
+{% assign articles = site.articles | sort: 'published' | reverse %}{% for article in articles %}{% assign article_path = article.url | replace: '/index.html', '/' %}- [{{ article.title }}]({{ article_path | absolute_url }})
 {% endfor %}
-## Conference talks
+## Talks and Videos
 
-{% assign talks = site.talks | sort: 'published' | reverse %}{% for talk in talks %}- [{{ talk.title }}]({{ talk.url | absolute_url }})
+{% assign talks = site.talks | sort: 'published' | reverse %}{% for talk in talks %}{% assign talk_path = talk.url | replace: '/index.html', '/' %}- [{{ talk.title }}]({{ talk_path | absolute_url }})
 {% endfor %}

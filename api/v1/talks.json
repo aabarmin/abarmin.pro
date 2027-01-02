@@ -3,13 +3,18 @@ permalink: /api/v1/talks.json
 ---
 [
   {% assign talks = site.talks | sort: 'published' | reverse %}{% for talk in talks %}{% unless forloop.first %},{% endunless %}
+  {% assign canonical_path = talk.url | replace: '/index.html', '/' %}
+  {% assign canonical_url = canonical_path | absolute_url %}
+  {% assign talk_key = talk.path | split: '/' | last | replace: '.md', '' %}
+  {% assign talk_language = site.data.content_languages.talks[talk_key] | default: talk.content_lang | default: 'en' %}
   {
-    "id": {{ talk.url | absolute_url | jsonify }},
-    "title": {{ talk.title | jsonify }},
-    "description": {{ talk.description | jsonify }},
+    "id": {{ canonical_url | jsonify }},
+    "title": {{ talk.title | jsonify }}{% if talk.description != empty %},
+    "description": {{ talk.description | jsonify }}{% endif %},
     "date": {{ talk.published | date: '%Y-%m-%d' | jsonify }},
+    "language": {{ talk_language | jsonify }},
     "topics": {{ talk.categories | jsonify }},
-    "canonicalUrl": {{ talk.url | absolute_url | jsonify }}{% if talk.youtube_url %},
+    "canonicalUrl": {{ canonical_url | jsonify }}{% if talk.youtube_url %},
     "videoUrl": {{ talk.youtube_url | jsonify }}{% endif %}{% if talk.playlist_url %},
     "playlistUrl": {{ talk.playlist_url | jsonify }}{% endif %}{% if talk.slides_url %},
     "slidesUrl": {{ talk.slides_url | jsonify }}{% endif %}{% if talk.location %},

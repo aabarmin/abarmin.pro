@@ -19,6 +19,8 @@ This is a GitHub Pages-compatible Jekyll site for Aleksandr, using Bootstrap 5.3
 - `assets/js/theme.js` handles the Light/Dark/System theme preference.
 - jQuery 3.7.1 is loaded before `assets/js/theme.js`; use it for site interactions.
 - `_data/cv_en.yml` and `_data/cv_ru.yml` are the language-specific CV sources of truth.
+- `_data/expertise.yml` is the source of professional competencies reused by JSON-LD, the public API, and LLM descriptions.
+- `_data/content_languages.yml` records talk presentation languages when they differ from the English interface default; article content languages are declared with `content_lang` front matter/defaults.
 - `_data/i18n.yml` contains shared English/Russian interface labels.
 - `_data/navigation.yml` contains the top-level navigation item keys and localized URLs; labels come from `_data/i18n.yml`.
 - `_includes/structured-data.html` contains the shared Schema.org JSON-LD graph used by the HTML layouts.
@@ -27,7 +29,7 @@ This is a GitHub Pages-compatible Jekyll site for Aleksandr, using Bootstrap 5.3
 - Articles are stored as `_articles/YYYY-MM-DD-article-title.md` collection documents and use `_layouts/article.html`.
 - The English talks pages are published at `/talks/` and use `_layouts/talks.html`.
 - Talks are stored as `_talks/YYYY-MM-DD-talk-title.md` collection documents. YouTube links are stored in each document's `youtube_url` field.
-- `api/v1/*.json` contains the Liquid templates for the public read-only JSON API. The API must be derived from the CV data and collections, not maintained as duplicated content.
+- `api/v1/*.json` contains the Liquid templates for the public read-only JSON API. The API must be derived from the CV data, expertise/language data, and collections, not maintained as duplicated content.
 - `llms.txt` and `llms-full.txt` are generated machine-readable indexes and must reference the public API discovery endpoint when API endpoints change.
 - `robots.txt` and `sitemap.xml` are native Jekyll templates. The sitemap contains canonical public HTML URLs only; it excludes pagination, API endpoints, and auxiliary text/XML files.
 

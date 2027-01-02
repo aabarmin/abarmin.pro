@@ -42,5 +42,13 @@ permalink: /api/v1/experience.json
       "issuer": {{ item.issuer | jsonify }},
       "status": {{ item.year | jsonify }}
     }{% endfor %}
+  ],
+  "patents": [
+    {% for item in cv.patents %}{% unless forloop.first %},{% endunless %}
+    {{ item | jsonify }}{% endfor %}
+  ],
+  "awards": [
+    {% for item in cv.awards %}{% unless forloop.first %},{% endunless %}
+    {{ item | jsonify }}{% endfor %}
   ]
 }

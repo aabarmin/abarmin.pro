@@ -9,6 +9,10 @@ permalink: /llms-full.txt
 
 {{ site.data.cv_en.profile.name }} is {{ site.data.cv_en.profile.headline | downcase }}. His work focuses on software engineering, architecture, technical leadership, and building useful engineering communities.
 
+Areas of expertise: {{ site.data.expertise | join: ', ' }}.
+
+Author entity: {{ site.url | append: site.baseurl | append: '/#person' }}
+
 {% for item in site.data.cv_en.profile.summary %}- {{ item }}
 {% endfor %}
 
@@ -71,25 +75,27 @@ permalink: /llms-full.txt
 
 ## Published articles
 
-{% assign articles = site.articles | sort: 'published' | reverse %}{% for article in articles %}
+{% assign articles = site.articles | sort: 'published' | reverse %}{% for article in articles %}{% assign article_path = article.url | replace: '/index.html', '/' %}{% assign article_url = article_path | absolute_url %}{% assign asset_src = 'src="' | append: site.url | append: site.baseurl | append: '/assets/' %}{% assign asset_href = 'href="' | append: site.url | append: site.baseurl | append: '/assets/' %}{% assign article_content = article.content | replace: 'src="/assets/', asset_src | replace: 'href="/assets/', asset_href %}
 ### {{ article.title }}
 
+- Language: {{ article.content_lang | default: 'en' }}
 - Published: {{ article.published | date: '%Y-%m-%d' }}
 - Canonical source: {{ article.source_url }}
-- Website URL: {{ article.url | absolute_url }}
+- Website URL: {{ article_url }}
 
-{{ article.content }}
+{{ article_content }}
 
 ---
 {% endfor %}
-## Conference talks
+## Talks and Videos
 
-{% assign talks = site.talks | sort: 'published' | reverse %}{% for talk in talks %}
+{% assign talks = site.talks | sort: 'published' | reverse %}{% for talk in talks %}{% assign talk_path = talk.url | replace: '/index.html', '/' %}{% assign talk_url = talk_path | absolute_url %}{% assign talk_key = talk.path | split: '/' | last | replace: '.md', '' %}{% assign talk_language = site.data.content_languages.talks[talk_key] | default: talk.content_lang | default: 'en' %}
 ### {{ talk.title }}
 
+- Language: {{ talk_language }}
 - Date: {{ talk.published | date: '%Y-%m-%d' }}
 - Category: {{ talk.category }}
-- Website URL: {{ talk.url | absolute_url }}
+- Website URL: {{ talk_url }}
 - Video: {{ talk.youtube_url }}
 {% if talk.playlist_url %}- Playlist: {{ talk.playlist_url }}
 {% endif %}

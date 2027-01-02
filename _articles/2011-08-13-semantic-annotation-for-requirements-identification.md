@@ -5,6 +5,7 @@ description: Статья о применении семантической а�
 published: 2011-08-13
 source_url: https://habr.com/en/articles/126248/
 lang: en
+content_lang: ru
 ---
 
 

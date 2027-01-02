@@ -1,7 +1,8 @@
 {% assign website_url = site.url | append: site.baseurl %}
 {% assign website_id = website_url | append: '/#website' %}
 {% assign person_id = website_url | append: '/#person' %}
-{% assign page_url = page.url | absolute_url %}
+{% assign normalized_page_path = page.url | replace: '/index.html', '/' %}
+{% assign page_url = normalized_page_path | absolute_url %}
 {% assign page_description = page.description | default: site.description %}
 {% assign cv = site.data.cv_en %}
 {% if page.lang == 'ru' %}
@@ -42,30 +43,24 @@
       "@type": "Person",
       "@id": {{ person_id | jsonify }},
       "name": {{ cv.profile.name | jsonify }},
-      "url": {{ website_url | append: '/' | jsonify }},
-      "image": {{ '/assets/favicon.svg' | absolute_url | jsonify }}{% if current_position.title %},
+      "url": {{ website_url | append: '/' | jsonify }}{% if current_position.title %},
       "jobTitle": {{ current_position.title | jsonify }}{% endif %}{% if current_employer.company %},
       "worksFor": {
         "@type": "Organization",
         "name": {{ current_employer.company | jsonify }}
       }{% endif %},
-      "knowsAbout": [
-        {% assign expertise_started = false %}{% for employer in cv.experience %}{% for position in employer.positions %}{% if position.area %}{% if expertise_started %},{% endif %}
-        {{ position.area | jsonify }}{% assign expertise_started = true %}{% endif %}{% endfor %}{% endfor %}
-      ],
+      "knowsAbout": {{ site.data.expertise | jsonify }},
       "sameAs": [
         {% assign profile_started = false %}{% if contact.linkedin %}{{ contact.linkedin | jsonify }}{% assign profile_started = true %}{% endif %}{% if contact.github %}{% if profile_started %},{% endif %}{{ contact.github | jsonify }}{% assign profile_started = true %}{% endif %}{% if contact.youtube %}{% if profile_started %},{% endif %}{{ contact.youtube | jsonify }}{% assign profile_started = true %}{% endif %}{% if contact.x %}{% if profile_started %},{% endif %}{{ contact.x | jsonify }}{% endif %}
       ]{% if page.url == '/cv/' or page.url == '/ru/cv/' %},
-      "alumniOf": [
-        {% for item in cv.education %}{% unless forloop.first %},{% endunless %}
-        {
-          "@type": "EducationalOrganization",
-          "name": {{ item.institution | jsonify }},
-          "description": {{ item.qualification | jsonify }}
-        }{% endfor %}
-      ],
       "hasCredential": [
-        {% for item in cv.certifications %}{% unless forloop.first %},{% endunless %}
+        {% assign credential_started = false %}{% for item in cv.education %}{% if credential_started %},{% endif %}
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": {{ item.institution | jsonify }},
+          "description": {{ item.qualification | jsonify }},
+          "credentialCategory": "academic degree"
+        }{% assign credential_started = true %}{% endfor %}{% for item in cv.certifications %}{% if credential_started %},{% endif %}
         {
           "@type": "EducationalOccupationalCredential",
           "name": {{ item.name | jsonify }},
@@ -74,9 +69,10 @@
             "@type": "Organization",
             "name": {{ item.issuer | jsonify }}
           }
-        }{% endfor %}
+        }{% assign credential_started = true %}{% endfor %}
       ]{% endif %}
     }{% endif %}{% if page.layout == 'article' %},
+    {% assign article_content_lang = page.content_lang | default: 'en' %}
     {
       "@type": "TechArticle",
       "@id": {{ page_url | append: '#article' | jsonify }},
@@ -87,23 +83,27 @@
         "@id": {{ person_id | jsonify }}
       },
       "datePublished": {{ page.published | date: '%Y-%m-%d' | jsonify }},
-      "inLanguage": {{ page.lang | default: site.lang | jsonify }},
+      "inLanguage": {{ article_content_lang | jsonify }},
       "isPartOf": {
         "@id": {{ website_id | jsonify }}
       }{% if page.thumbnail %},
       "image": {{ page.thumbnail | absolute_url | jsonify }}{% endif %}{% if page.keywords %},
       "keywords": {{ page.keywords | jsonify }}{% endif %}
     }{% elsif page.layout == 'talk' %},
+    {% assign talk_key = page.path | split: '/' | last | replace: '.md', '' %}
+    {% assign talk_content_lang = site.data.content_languages.talks[talk_key] | default: page.content_lang | default: 'en' %}
     {
       "@type": "CreativeWork",
       "@id": {{ page_url | append: '#talk' | jsonify }},
       "name": {{ page.title | jsonify }},
-      "description": {{ page.description | default: site.description | jsonify }},
+      {% if page.description != empty %}
+      "description": {{ page.description | jsonify }},
+      {% endif %}
       "url": {{ page_url | jsonify }},
       "author": {
         "@id": {{ person_id | jsonify }}
       },
-      "inLanguage": {{ page.lang | default: site.lang | jsonify }},
+      "inLanguage": {{ talk_content_lang | jsonify }},
       "isPartOf": {
         "@id": {{ website_id | jsonify }}
       }{% if page.youtube_url or page.playlist_url %},
@@ -116,7 +116,10 @@
       "@type": "VideoObject",
       "@id": {{ page_url | append: '#video' | jsonify }},
       "name": {{ page.title | jsonify }},
-      "description": {{ page.description | default: site.description | jsonify }},
+      {% if page.description != empty %}
+      "description": {{ page.description | jsonify }},
+      {% endif %}
+      "inLanguage": {{ talk_content_lang | jsonify }},
       "url": {{ page.youtube_url | jsonify }},
       "uploadDate": {{ page.published | date: '%Y-%m-%d' | jsonify }},
       "thumbnailUrl": {{ page.thumbnail | absolute_url | jsonify }},
@@ -140,7 +143,7 @@
           {
             "@type": "ListItem",
             "position": {{ forloop.index }},
-            "url": {{ item.url | absolute_url | jsonify }},
+            "url": {{ item.url | replace: '/index.html', '/' | absolute_url | jsonify }},
             "name": {{ item.title | jsonify }}
           }{% endfor %}
         ]

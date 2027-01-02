@@ -3,13 +3,19 @@ permalink: /api/v1/articles.json
 ---
 [
   {% assign articles = site.articles | sort: 'published' | reverse %}{% for article in articles %}{% unless forloop.first %},{% endunless %}
+  {% assign canonical_path = article.url | replace: '/index.html', '/' %}
+  {% assign canonical_url = canonical_path | absolute_url %}
+  {% assign asset_src = 'src="' | append: site.url | append: site.baseurl | append: '/assets/' %}
+  {% assign asset_href = 'href="' | append: site.url | append: site.baseurl | append: '/assets/' %}
+  {% assign article_content = article.content | replace: 'src="/assets/', asset_src | replace: 'href="/assets/', asset_href %}
   {
-    "id": {{ article.url | absolute_url | jsonify }},
+    "id": {{ canonical_url | jsonify }},
     "title": {{ article.title | jsonify }},
     "description": {{ article.description | jsonify }},
     "publicationDate": {{ article.published | date: '%Y-%m-%d' | jsonify }},
-    "canonicalUrl": {{ article.url | absolute_url | jsonify }},
-    "content": {{ article.content | jsonify }},
+    "canonicalUrl": {{ canonical_url | jsonify }},
+    "language": {{ article.content_lang | default: 'en' | jsonify }},
+    "content": {{ article_content | jsonify }},
     "contentFormat": "html"{% if article.source_url %},
     "originalSourceUrl": {{ article.source_url | jsonify }}{% endif %}{% if article.last_modified_at %},
     "modificationDate": {{ article.last_modified_at | date: '%Y-%m-%d' | jsonify }}{% endif %}{% if article.tags %},
