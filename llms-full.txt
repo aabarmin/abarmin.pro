@@ -12,6 +12,14 @@ permalink: /llms-full.txt
 {% for item in site.data.cv_en.profile.summary %}- {{ item }}
 {% endfor %}
 
+## Public JSON API
+
+- [API discovery]({{ '/api/v1/index.json' | absolute_url }}): Available read-only API endpoints and their descriptions.
+- [Profile]({{ '/api/v1/profile.json' | absolute_url }}): Public author identity, biography, expertise, and profiles.
+- [Experience]({{ '/api/v1/experience.json' | absolute_url }}): Professional history, education, and certifications.
+- [Articles]({{ '/api/v1/articles.json' | absolute_url }}): All published articles and their full content.
+- [Talks]({{ '/api/v1/talks.json' | absolute_url }}): All published talks, descriptions, and public recording links.
+
 ## Curriculum vitae
 
 ### Contact

@@ -21,11 +21,15 @@ This is a GitHub Pages-compatible Jekyll site for Aleksandr, using Bootstrap 5.3
 - `_data/cv_en.yml` and `_data/cv_ru.yml` are the language-specific CV sources of truth.
 - `_data/i18n.yml` contains shared English/Russian interface labels.
 - `_data/navigation.yml` contains the top-level navigation item keys and localized URLs; labels come from `_data/i18n.yml`.
+- `_includes/structured-data.html` contains the shared Schema.org JSON-LD graph used by the HTML layouts.
 - `index.markdown`, `cv.md`, and `talks/index.html` are the English pages.
 - `ru/` contains the Russian equivalents at `/ru/`, `/ru/cv/`, and `/ru/talks/`.
 - Articles are stored as `_articles/YYYY-MM-DD-article-title.md` collection documents and use `_layouts/article.html`.
 - The English talks pages are published at `/talks/` and use `_layouts/talks.html`.
 - Talks are stored as `_talks/YYYY-MM-DD-talk-title.md` collection documents. YouTube links are stored in each document's `youtube_url` field.
+- `api/v1/*.json` contains the Liquid templates for the public read-only JSON API. The API must be derived from the CV data and collections, not maintained as duplicated content.
+- `llms.txt` and `llms-full.txt` are generated machine-readable indexes and must reference the public API discovery endpoint when API endpoints change.
+- `robots.txt` and `sitemap.xml` are native Jekyll templates. The sitemap contains canonical public HTML URLs only; it excludes pagination, API endpoints, and auxiliary text/XML files.
 
 ## Content and language conventions
 
@@ -56,5 +60,7 @@ bundle exec jekyll build
 ```
 
 Also check `git diff --check` and verify both English and Russian routes in `_site/` when changing templates or content.
+
+When changing CV data, collections, or machine-readable templates, run `ruby script/check_public_outputs.rb` after the build. It verifies that `_site/api/v1/index.json`, `profile.json`, `experience.json`, `articles.json`, and `talks.json` parse as JSON; the discovery document links to all four data endpoints; and the article and talk arrays include every published collection document regardless of pagination. It also confirms that both LLM files contain the API discovery link, `robots.txt` points to the absolute sitemap URL, and `sitemap.xml` parses as XML with unique absolute URLs and no `/page/`, `/api/`, `/llms`, `/robots.txt`, or `/sitemap.xml` entries.
 
 GitHub Actions runs the same Jekyll build and uses HTML Proofer to check generated internal links. Pull requests run the checks without deploying; pushes to `main` deploy through the GitHub Pages environment.

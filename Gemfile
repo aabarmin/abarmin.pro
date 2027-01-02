@@ -13,7 +13,6 @@ gem "jekyll", "~> 4.4.1"
 group :jekyll_plugins do
   gem "jekyll-paginate-v2", "~> 3.0"
   gem "jekyll-feed", "~> 0.12"
-  gem "jekyll-sitemap", "~> 1.4"
 end
 
 

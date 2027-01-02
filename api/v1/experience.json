@@ -1,0 +1,46 @@
+---
+permalink: /api/v1/experience.json
+---
+{% assign cv = site.data.cv_en %}
+{
+  "experience": [
+    {% for employer in cv.experience %}{% unless forloop.first %},{% endunless %}
+    {
+      "company": {{ employer.company | jsonify }},
+      "description": {{ employer.description | jsonify }},
+      "location": {{ employer.location | jsonify }},
+      "positions": [
+        {% for position in employer.positions %}{% unless forloop.first %},{% endunless %}
+        {
+          "title": {{ position.title | jsonify }},
+          "period": {{ position.period | jsonify }}{% if position.area %},
+          "area": {{ position.area | jsonify }}{% endif %}{% if position.highlights %},
+          "highlights": {{ position.highlights | jsonify }}{% endif %}{% if position.projects %},
+          "projects": [
+            {% for project in position.projects %}{% unless forloop.first %},{% endunless %}
+            {
+              "name": {{ project.name | jsonify }},
+              "highlights": {{ project.highlights | jsonify }}
+            }{% endfor %}
+          ]{% endif %}
+        }{% endfor %}
+      ]
+    }{% endfor %}
+  ],
+  "education": [
+    {% for item in cv.education %}{% unless forloop.first %},{% endunless %}
+    {
+      "institution": {{ item.institution | jsonify }},
+      "qualification": {{ item.qualification | jsonify }},
+      "period": {{ item.period | jsonify }}
+    }{% endfor %}
+  ],
+  "certifications": [
+    {% for item in cv.certifications %}{% unless forloop.first %},{% endunless %}
+    {
+      "name": {{ item.name | jsonify }},
+      "issuer": {{ item.issuer | jsonify }},
+      "status": {{ item.year | jsonify }}
+    }{% endfor %}
+  ]
+}
