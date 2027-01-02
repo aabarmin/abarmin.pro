@@ -9,7 +9,6 @@ google_analytics: "G-QTQCYEHQLJ"
 plugins:
   - jekyll-paginate-v2
   - jekyll-feed
-  - jekyll-sitemap
 
 feed:
   path: /feed/posts.xml

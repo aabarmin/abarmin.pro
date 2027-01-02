@@ -1,0 +1,31 @@
+---
+permalink: /api/v1/index.json
+---
+{
+  "name": "{{ site.title }} Public API",
+  "version": "v1",
+  "websiteUrl": {{ site.url | append: site.baseurl | append: '/' | jsonify }},
+  "description": "A public, read-only JSON API for {{ site.title }}'s profile, experience, articles, and talks.",
+  "endpoints": [
+    {
+      "name": "profile",
+      "description": "Public author identity, biography, expertise, and professional profiles.",
+      "url": {{ '/api/v1/profile.json' | absolute_url | jsonify }}
+    },
+    {
+      "name": "experience",
+      "description": "Professional history, education, and certifications.",
+      "url": {{ '/api/v1/experience.json' | absolute_url | jsonify }}
+    },
+    {
+      "name": "articles",
+      "description": "All published articles with canonical URLs and full textual content.",
+      "url": {{ '/api/v1/articles.json' | absolute_url | jsonify }}
+    },
+    {
+      "name": "talks",
+      "description": "All published talks with descriptions and public recording links.",
+      "url": {{ '/api/v1/talks.json' | absolute_url | jsonify }}
+    }
+  ]
+}

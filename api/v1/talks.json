@@ -1,0 +1,20 @@
+---
+permalink: /api/v1/talks.json
+---
+[
+  {% assign talks = site.talks | sort: 'published' | reverse %}{% for talk in talks %}{% unless forloop.first %},{% endunless %}
+  {
+    "id": {{ talk.url | absolute_url | jsonify }},
+    "title": {{ talk.title | jsonify }},
+    "description": {{ talk.description | jsonify }},
+    "date": {{ talk.published | date: '%Y-%m-%d' | jsonify }},
+    "topics": {{ talk.categories | jsonify }},
+    "canonicalUrl": {{ talk.url | absolute_url | jsonify }}{% if talk.youtube_url %},
+    "videoUrl": {{ talk.youtube_url | jsonify }}{% endif %}{% if talk.playlist_url %},
+    "playlistUrl": {{ talk.playlist_url | jsonify }}{% endif %}{% if talk.slides_url %},
+    "slidesUrl": {{ talk.slides_url | jsonify }}{% endif %}{% if talk.location %},
+    "location": {{ talk.location | jsonify }}{% endif %}{% if talk.conference %},
+    "eventName": {{ talk.conference | jsonify }}{% elsif talk.event %},
+    "eventName": {{ talk.event | jsonify }}{% endif %}
+  }{% endfor %}
+]
