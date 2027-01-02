@@ -10,8 +10,10 @@ layout: default
   {% assign talk_title = page.title_ru | default: page.title %}
   {% assign talk_description = page.description_ru | default: page.description %}
 {% endif %}
+{% assign talk_key = page.path | split: '/' | last | replace: '.md', '' %}
+{% assign talk_content_lang = site.data.content_languages.talks[talk_key] | default: page.content_lang | default: 'en' %}
 
-<article class="container shell talk-page">
+<article class="container shell talk-page" lang="{{ talk_content_lang }}">
   <header class="page-hero">
     <p class="eyebrow">{{ page.category }}</p>
     <h1>{{ talk_title }}</h1>
@@ -26,7 +28,7 @@ layout: default
       alt="{{ words.talks_preview_alt }} {{ talk_title }}"
     >
 
-    <div class="talk-description">
+    <div class="talk-description" lang="{{ talk_content_lang }}">
       {{ talk_description | markdownify | replace: '<a href="', '<a target="_blank" rel="nofollow noopener noreferrer" href="' }}
     </div>
 

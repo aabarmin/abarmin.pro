@@ -8,8 +8,9 @@ layout: default
 {% if locale == 'ru' %}
   {% assign article_title = page.title_ru | default: page.title %}
 {% endif %}
+{% assign article_content_lang = page.content_lang | default: 'en' %}
 
-<article class="container shell article-page">
+<article class="container shell article-page" lang="{{ article_content_lang }}">
   <header class="page-hero">
     <p class="eyebrow">{{ words.articles_eyebrow }}</p>
     <h1>{{ article_title }}</h1>
@@ -17,7 +18,7 @@ layout: default
     <a class="button-quiet" href="{% if locale == 'ru' %}{{ '/ru/articles/' | relative_url }}{% else %}{{ '/articles/' | relative_url }}{% endif %}">{{ words.articles_back }}</a>
   </header>
 
-  <div class="article-content">
+  <div class="article-content" lang="{{ article_content_lang }}">
     {{ content }}
   </div>
 

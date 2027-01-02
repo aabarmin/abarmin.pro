@@ -16,10 +16,7 @@ permalink: /api/v1/profile.json
     "role": {{ position.title | jsonify }},
     "period": {{ position.period | jsonify }}
   },
-  "areasOfExpertise": [
-    {% assign expertise_started = false %}{% for company in cv.experience %}{% for role in company.positions %}{% if role.area %}{% if expertise_started %},{% endif %}{{ role.area | jsonify }}{% assign expertise_started = true %}{% endif %}{% endfor %}{% endfor %}
-  ],
-  "profileImageUrl": {{ '/assets/favicon.svg' | absolute_url | jsonify }},
+  "areasOfExpertise": {{ site.data.expertise | jsonify }},
   "websiteUrl": {{ site.url | append: site.baseurl | append: '/' | jsonify }},
   "profiles": [
     {% assign profile_started = false %}{% if cv.profile.contact.linkedin %}{"name":"LinkedIn","url":{{ cv.profile.contact.linkedin | jsonify }}}{% assign profile_started = true %}{% endif %}{% if cv.profile.contact.github %}{% if profile_started %},{% endif %}{"name":"GitHub","url":{{ cv.profile.contact.github | jsonify }}}{% assign profile_started = true %}{% endif %}{% if cv.profile.contact.youtube %}{% if profile_started %},{% endif %}{"name":"YouTube","url":{{ cv.profile.contact.youtube | jsonify }}}{% assign profile_started = true %}{% endif %}{% if cv.profile.contact.x %}{% if profile_started %},{% endif %}{"name":"X","url":{{ cv.profile.contact.x | jsonify }}}{% endif %}

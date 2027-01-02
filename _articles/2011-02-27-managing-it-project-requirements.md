@@ -4,6 +4,7 @@ description: Материал об управлении требованиями
 published: 2011-02-27
 source_url: https://habr.com/en/articles/114571/
 lang: en
+content_lang: ru
 ---
 
 

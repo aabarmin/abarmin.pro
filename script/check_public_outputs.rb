@@ -38,6 +38,8 @@ end
 
 api_files = %w[index profile experience articles talks]
 api = {}
+author_id = "https://abarmin.pro/#person"
+valid_languages = %w[en en-GB ru]
 
 api_files.each do |name|
   begin
@@ -54,14 +56,21 @@ if api["index"]
 
   api["index"]["endpoints"].to_a.each do |endpoint|
     failures << "api/v1/index.json: invalid endpoint URL" unless absolute_url?(endpoint["url"])
+    expected_url = "https://abarmin.pro/api/v1/#{endpoint["name"]}.json"
+    failures << "api/v1/index.json: endpoint URL does not match its name" unless endpoint["url"] == expected_url
   end
 end
 
 profile = api["profile"]
 if profile
-  %w[id name professionalTitle currentEmployer areasOfExpertise profileImageUrl websiteUrl profiles].each do |property|
+  %w[id name professionalTitle currentEmployer areasOfExpertise websiteUrl profiles].each do |property|
     failures << "api/v1/profile.json: missing #{property}" if profile[property].nil?
   end
+  failures << "api/v1/profile.json: incorrect author ID" unless profile["id"] == author_id
+  failures << "api/v1/profile.json: duplicate expertise values" unless profile["areasOfExpertise"].to_a.uniq.length == profile["areasOfExpertise"].to_a.length
+  failures << "api/v1/profile.json: profile image must be omitted when no portrait exists" if profile.key?("profileImageUrl")
+  expertise = YAML.safe_load(File.read("_data/expertise.yml", encoding: "UTF-8"))
+  failures << "api/v1/profile.json: expertise is out of sync with _data/expertise.yml" unless profile["areasOfExpertise"] == expertise
 end
 
 experience = api["experience"]
@@ -84,6 +93,12 @@ content_urls = []
       failures << "api/v1/#{name}.json: document missing #{property}" if document[property].nil?
     end
     failures << "api/v1/#{name}.json: invalid canonical URL" unless absolute_url?(document["canonicalUrl"])
+    failures << "api/v1/#{name}.json: missing or invalid language" unless valid_languages.include?(document["language"])
+    if name == "articles"
+      failures << "api/v1/articles.json: contentFormat must be html" unless document["contentFormat"] == "html"
+      asset_urls = document["content"].to_s.scan(/(?:src|href)=\"([^\"]+)\"/).flatten.grep(%r{/assets/})
+      failures << "api/v1/articles.json: relative asset URL in content" unless asset_urls.all? { |url| absolute_url?(url) }
+    end
     content_urls << document["canonicalUrl"]
   end
 end
@@ -97,11 +112,22 @@ llms_files = %w[llms.txt llms-full.txt]
 llms_files.each do |relative_path|
   content = read_file(site_directory, relative_path)
   failures << "#{relative_path}: missing API discovery link" unless content.include?("/api/v1/index.json")
+  failures << "#{relative_path}: missing canonical author ID" unless content.include?(author_id)
+  failures << "#{relative_path}: contains index.html URL" if content.include?("index.html")
+  content_urls.each do |url|
+    failures << "#{relative_path}: missing content URL #{url}" unless content.include?(url)
+  end
 end
 
 robots = read_file(site_directory, "robots.txt")
 sitemap_match = robots.match(/^Sitemap:\s+(\S+)$/)
 failures << "robots.txt: missing absolute sitemap URL" unless sitemap_match && absolute_url?(sitemap_match[1])
+
+%w[feed.xml feed/posts.xml].each do |relative_path|
+  next unless File.file?(File.join(site_directory, relative_path))
+
+  failures << "#{relative_path}: contains index.html URL" if read_file(site_directory, relative_path).include?("index.html")
+end
 
 begin
   sitemap = REXML::Document.new(read_file(site_directory, "sitemap.xml"))
@@ -118,6 +144,42 @@ begin
 
   content_urls.each do |url|
     failures << "sitemap.xml: missing published content URL #{url}" unless sitemap_urls.include?(url)
+  end
+
+  html_canonical_urls = []
+expected_expertise = YAML.safe_load(File.read("_data/expertise.yml", encoding: "UTF-8"))
+  Dir.glob(File.join(site_directory, "**/*.html")).each do |file|
+    html = File.read(file, encoding: "UTF-8")
+    canonical_match = html.match(%r{<link\s+rel="canonical"\s+href="([^"]+)"}i)
+    if canonical_match
+      html_canonical_urls << canonical_match[1]
+      failures << "#{file}: canonical URL contains index.html" if canonical_match[1].include?("index.html")
+    else
+      failures << "#{file}: missing canonical URL"
+    end
+
+    failures << "#{file}: missing canonical author reference" unless html.include?(author_id)
+    failures << "#{file}: hreflang URL contains index.html" if html.scan(%r{hreflang="[^"]+"\s+href="([^"]+)"}i).flatten.any? { |url| url.include?("index.html") }
+    failures << "#{file}: internal URL contains index.html" if html.match?(%r{(?:href|src)="(?:https://abarmin\.pro)?/[^"# ]*index\.html(?:[#"]|$)}i)
+
+    html.scan(%r{<script type="application/ld\+json">(.*?)</script>}m).each do |match|
+      begin
+        graph = JSON.parse(match[0])["@graph"].to_a
+        graph.each do |node|
+          if node["@type"] == "Person"
+            failures << "#{file}: Person image must be omitted when no portrait exists" if node.key?("image")
+            failures << "#{file}: Person has duplicate expertise values" unless node["knowsAbout"].to_a.uniq.length == node["knowsAbout"].to_a.length
+            failures << "#{file}: Person expertise is out of sync with _data/expertise.yml" unless node["knowsAbout"] == expected_expertise
+          end
+        end
+      rescue JSON::ParserError => error
+        failures << "#{file}: invalid JSON-LD: #{error.message}"
+      end
+    end
+  end
+
+  sitemap_urls.each do |url|
+    failures << "sitemap.xml: URL is missing from HTML canonicals #{url}" unless html_canonical_urls.include?(url)
   end
 rescue REXML::ParseException => error
   failures << "sitemap.xml: #{error.message}"

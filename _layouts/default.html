@@ -7,6 +7,10 @@
     {% assign page_title = page.title | default: words.site_title %}
     {% assign page_description = page.description | default: site.description %}
     {% assign page_image = page.thumbnail | default: '/assets/favicon.svg' %}
+    {% assign canonical_path = page.url | replace: '/index.html', '/' %}
+    {% assign canonical_url = canonical_path | absolute_url %}
+    {% assign translation_path = page.translation_url | replace: '/index.html', '/' %}
+    {% assign translation_url = translation_path | absolute_url %}
     {% assign page_type = 'website' %}
     {% if page.collection == 'talks' %}
       {% assign page_type = 'article' %}
@@ -14,7 +18,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ page_description | escape }}">
-    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="canonical" href="{{ canonical_url }}">
     <link
       rel="alternate"
       type="application/json"
@@ -36,7 +40,7 @@
     <meta property="og:type" content="{{ page_type }}">
     <meta property="og:title" content="{{ page_title | escape }}">
     <meta property="og:description" content="{{ page_description | escape }}">
-    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:url" content="{{ canonical_url }}">
     <meta property="og:image" content="{{ page_image | absolute_url }}">
     <meta property="og:site_name" content="{{ words.site_title | escape }}">
     <meta name="twitter:card" content="summary_large_image">
@@ -44,13 +48,13 @@
     <meta name="twitter:description" content="{{ page_description | escape }}">
     <meta name="twitter:image" content="{{ page_image | absolute_url }}">
     {% if page.translation_url %}
-      {% assign default_language_url = page.url %}
+      {% assign default_language_url = canonical_url %}
       {% if page.lang == 'ru' %}
-        {% assign default_language_url = page.translation_url %}
+        {% assign default_language_url = translation_url %}
       {% endif %}
-      <link rel="alternate" hreflang="{{ page.lang | default: 'en' }}" href="{{ page.url | absolute_url }}">
-      <link rel="alternate" hreflang="{% if page.lang == 'ru' %}en{% else %}ru{% endif %}" href="{{ page.translation_url | absolute_url }}">
-      <link rel="alternate" hreflang="x-default" href="{{ default_language_url | absolute_url }}">
+      <link rel="alternate" hreflang="{{ page.lang | default: 'en' }}" href="{{ canonical_url }}">
+      <link rel="alternate" hreflang="{% if page.lang == 'ru' %}en{% else %}ru{% endif %}" href="{{ translation_url }}">
+      <link rel="alternate" hreflang="x-default" href="{{ default_language_url }}">
     {% endif %}
     <title>{% if page.title %}{{ page.title }} · {% endif %}{{ words.site_title }}</title>
     {% include structured-data.html %}
@@ -102,7 +106,7 @@
                 </li>
               {% endfor %}
               <li class="nav-item">
-                <a class="language-link" href="{{ page.translation_url | default: '/' | relative_url }}">{{ words.switch_label }}</a>
+                <a class="language-link" href="{{ translation_path | default: '/' | relative_url }}">{{ words.switch_label }}</a>
               </li>
               <li class="nav-item theme-control">
                 <span class="theme-icon" aria-hidden="true">☼</span>
