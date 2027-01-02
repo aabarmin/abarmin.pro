@@ -3,9 +3,9 @@ permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{% assign public_pages = site.pages | sort: 'url' %}{% for item in public_pages %}{% assign item_path = item.path | default: '' %}{% unless item.url contains '/page/' or item.url contains '/api/' or item.url contains '.txt' or item.url contains '.json' or item.url contains '.xml' or item.url contains '404' or item_path == 'sitemap.xml' or item_path == 'robots.txt' %}
+{% assign public_pages = site.pages | sort: 'url' %}{% for item in public_pages %}{% assign item_path = item.path | default: '' %}{% assign canonical_url = item.url | replace: '/index.html', '/' %}{% unless item.url contains '/page/' or item.url contains '/api/' or item.url contains '/assets/' or item.url contains '.txt' or item.url contains '.json' or item.url contains '.xml' or item.url contains '404' or item_path == 'sitemap.xml' or item_path == 'robots.txt' %}
   <url>
-    <loc>{{ item.url | absolute_url }}</loc>
+    <loc>{{ canonical_url | absolute_url }}</loc>
     {% if item.last_modified_at %}<lastmod>{{ item.last_modified_at | date_to_xmlschema }}</lastmod>{% endif %}
   </url>
 {% endunless %}{% endfor %}
