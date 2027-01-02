@@ -1,0 +1,151 @@
+{% assign website_url = site.url | append: site.baseurl %}
+{% assign website_id = website_url | append: '/#website' %}
+{% assign person_id = website_url | append: '/#person' %}
+{% assign page_url = page.url | absolute_url %}
+{% assign page_description = page.description | default: site.description %}
+{% assign cv = site.data.cv_en %}
+{% if page.lang == 'ru' %}
+  {% assign cv = site.data.cv_ru %}
+{% endif %}
+{% assign current_employer = cv.experience | first %}
+{% assign current_position = current_employer.positions | first %}
+{% assign contact = cv.profile.contact %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": {{ website_id | jsonify }},
+      "url": {{ website_url | append: '/' | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "publisher": {
+        "@id": {{ person_id | jsonify }}
+      }
+    }{% if page.url == '/' or page.url == '/ru/' or page.url == '/cv/' or page.url == '/ru/cv/' %},
+    {
+      "@type": "ProfilePage",
+      "@id": {{ page_url | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "name": {{ page.title | default: site.title | jsonify }},
+      "description": {{ page_description | jsonify }},
+      "isPartOf": {
+        "@id": {{ website_id | jsonify }}
+      },
+      "mainEntity": {
+        "@id": {{ person_id | jsonify }}
+      }
+    }{% endif %}{% if page.url == '/' or page.url == '/ru/' or page.url == '/cv/' or page.url == '/ru/cv/' %},
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": {{ cv.profile.name | jsonify }},
+      "url": {{ website_url | append: '/' | jsonify }},
+      "image": {{ '/assets/favicon.svg' | absolute_url | jsonify }}{% if current_position.title %},
+      "jobTitle": {{ current_position.title | jsonify }}{% endif %}{% if current_employer.company %},
+      "worksFor": {
+        "@type": "Organization",
+        "name": {{ current_employer.company | jsonify }}
+      }{% endif %},
+      "knowsAbout": [
+        {% assign expertise_started = false %}{% for employer in cv.experience %}{% for position in employer.positions %}{% if position.area %}{% if expertise_started %},{% endif %}
+        {{ position.area | jsonify }}{% assign expertise_started = true %}{% endif %}{% endfor %}{% endfor %}
+      ],
+      "sameAs": [
+        {% assign profile_started = false %}{% if contact.linkedin %}{{ contact.linkedin | jsonify }}{% assign profile_started = true %}{% endif %}{% if contact.github %}{% if profile_started %},{% endif %}{{ contact.github | jsonify }}{% assign profile_started = true %}{% endif %}{% if contact.youtube %}{% if profile_started %},{% endif %}{{ contact.youtube | jsonify }}{% assign profile_started = true %}{% endif %}{% if contact.x %}{% if profile_started %},{% endif %}{{ contact.x | jsonify }}{% endif %}
+      ]{% if page.url == '/cv/' or page.url == '/ru/cv/' %},
+      "alumniOf": [
+        {% for item in cv.education %}{% unless forloop.first %},{% endunless %}
+        {
+          "@type": "EducationalOrganization",
+          "name": {{ item.institution | jsonify }},
+          "description": {{ item.qualification | jsonify }}
+        }{% endfor %}
+      ],
+      "hasCredential": [
+        {% for item in cv.certifications %}{% unless forloop.first %},{% endunless %}
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": {{ item.name | jsonify }},
+          "credentialCategory": "professional certification",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": {{ item.issuer | jsonify }}
+          }
+        }{% endfor %}
+      ]{% endif %}
+    }{% endif %}{% if page.layout == 'article' %},
+    {
+      "@type": "TechArticle",
+      "@id": {{ page_url | append: '#article' | jsonify }},
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page_description | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "author": {
+        "@id": {{ person_id | jsonify }}
+      },
+      "datePublished": {{ page.published | date: '%Y-%m-%d' | jsonify }},
+      "inLanguage": {{ page.lang | default: site.lang | jsonify }},
+      "isPartOf": {
+        "@id": {{ website_id | jsonify }}
+      }{% if page.thumbnail %},
+      "image": {{ page.thumbnail | absolute_url | jsonify }}{% endif %}{% if page.keywords %},
+      "keywords": {{ page.keywords | jsonify }}{% endif %}
+    }{% elsif page.layout == 'talk' %},
+    {
+      "@type": "CreativeWork",
+      "@id": {{ page_url | append: '#talk' | jsonify }},
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | default: site.description | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "author": {
+        "@id": {{ person_id | jsonify }}
+      },
+      "inLanguage": {{ page.lang | default: site.lang | jsonify }},
+      "isPartOf": {
+        "@id": {{ website_id | jsonify }}
+      }{% if page.youtube_url or page.playlist_url %},
+      "sameAs": [{% if page.youtube_url %}{{ page.youtube_url | jsonify }}{% endif %}{% if page.youtube_url and page.playlist_url %},{% endif %}{% if page.playlist_url %}{{ page.playlist_url | jsonify }}{% endif %}]{% endif %}{% if page.youtube_url %},
+      "subjectOf": {
+        "@id": {{ page_url | append: '#video' | jsonify }}
+      }{% endif %}
+    }{% if page.youtube_url %},
+    {
+      "@type": "VideoObject",
+      "@id": {{ page_url | append: '#video' | jsonify }},
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | default: site.description | jsonify }},
+      "url": {{ page.youtube_url | jsonify }},
+      "uploadDate": {{ page.published | date: '%Y-%m-%d' | jsonify }},
+      "thumbnailUrl": {{ page.thumbnail | absolute_url | jsonify }},
+      "about": {
+        "@id": {{ page_url | append: '#talk' | jsonify }}
+      }
+    }{% endif %}{% elsif page.layout == 'articles' or page.layout == 'talks' %},
+    {
+      "@type": "CollectionPage",
+      "@id": {{ page_url | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "name": {{ page.title | default: site.title | jsonify }},
+      "description": {{ page_description | jsonify }},
+      "isPartOf": {
+        "@id": {{ website_id | jsonify }}
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {% for item in paginator.posts %}{% unless forloop.first %},{% endunless %}
+          {
+            "@type": "ListItem",
+            "position": {{ forloop.index }},
+            "url": {{ item.url | absolute_url | jsonify }},
+            "name": {{ item.title | jsonify }}
+          }{% endfor %}
+        ]
+      }
+    }{% endif %}
+  ]
+}
+</script>
